@@ -1,5 +1,5 @@
 {
-  "cash": 52.716008465346626,
+  "cash": 53.37947513201329,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -8557,7 +8557,7 @@
       "order": "market",
       "fee_rate": 0.01,
       "fee_src": "market",
-      "status": "open",
+      "status": "won",
       "traders": [
         "quqqq"
       ],
@@ -8653,7 +8653,9 @@
       },
       "opened": "2026-11-28T15:32:06.918289+00:00",
       "ends": "2026-11-29T00:00:10.350465+00:00",
-      "stops": {}
+      "stops": {},
+      "closed": "2026-11-29T19:24:37.988405+00:00",
+      "pnl": 0.6626666666666667
     },
     {
       "asset": "112471333573347748867854881989309795717821901708108684637017444173892743727358",
@@ -8771,6 +8773,117 @@
           "pnl": -0.2925637500000001
         }
       }
+    },
+    {
+      "asset": "44895784795960791495461849378190270541866762141557245640814324648679893473647",
+      "condition": "0x85a5d196b33abc015aa5ca574af44e3faf14295e4048278dc2426dc8ddb5b83a",
+      "title": "Will the highest temperature in Moscow be -5\u00b0C on November 30?",
+      "outcome": "No",
+      "event": "highest-temperature-in-moscow-on-november-30-2026",
+      "price": 0.68,
+      "shares": 1.4705882352941175,
+      "stake": 1.0,
+      "fee": 0.0031999999999999997,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "quqqq"
+      ],
+      "holders": {
+        "0x1b29fd072a61e82c870034e25bd81169ef70f288": {
+          "name": "quqqq",
+          "size": 394.9256,
+          "entry": 0.7013,
+          "win_rate": 0.5938864628820961,
+          "roi": 0.12012040269856011,
+          "n": 229,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "ae71f1059587",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-11-29T19:25:32.272335+00:00",
+        "trigger_sha": "19846b6a3d84",
+        "book": {
+          "asks": [
+            [
+              0.68,
+              5.0
+            ],
+            [
+              0.69,
+              20.0
+            ],
+            [
+              0.7,
+              9.16
+            ],
+            [
+              0.71,
+              9.1
+            ],
+            [
+              0.81,
+              5.26
+            ]
+          ],
+          "bids": [
+            [
+              0.62,
+              5.0
+            ],
+            [
+              0.61,
+              5.0
+            ],
+            [
+              0.58,
+              5.0
+            ],
+            [
+              0.56,
+              18.47
+            ],
+            [
+              0.55,
+              66.62
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1795980332005",
+          "hash": "df88ac94bc2473260a09c02e9a602b75be397582"
+        }
+      },
+      "opened": "2026-11-29T19:25:32.272389+00:00",
+      "ends": "2026-11-30T00:00:13.507913+00:00"
     }
   ],
   "paused": false,
