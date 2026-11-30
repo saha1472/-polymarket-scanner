@@ -1,5 +1,5 @@
 {
-  "cash": 50.958983553262335,
+  "cash": 49.956383553262334,
   "bets": [
     {
       "asset": "26922035314154497018737638829774069315488348073215105242613348160492279741517",
@@ -1467,6 +1467,116 @@
           "pnl": -0.31073033707865166
         }
       }
+    },
+    {
+      "asset": "24749768087885983785030715651495672688337306061404553311689014414754123545707",
+      "condition": "0x6b495511b194e597932a7368f0213dcd57699f60350f289192f7809dab6726cb",
+      "title": "Will Jensen Huang say \"Apology\" during his GTC Washington, D.C. keynote?",
+      "outcome": "No",
+      "event": "what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote",
+      "price": 0.74,
+      "shares": 1.3513513513513513,
+      "stake": 1.0,
+      "fee": 0.0026000000000000003,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "lamyk"
+      ],
+      "holders": {
+        "0xc004b035b67be284e0d1db56c39e865df6cac095": {
+          "name": "lamyk",
+          "size": 100.0,
+          "entry": 0.75,
+          "win_rate": 0.6944444444444444,
+          "roi": 0.1793211030059209,
+          "n": 72,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "f028a79b4d01",
+        "scan": "TECH",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.04,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-11-30T04:01:58.457297+00:00",
+        "book": {
+          "asks": [
+            [
+              0.74,
+              20.0
+            ],
+            [
+              0.86,
+              10.0
+            ],
+            [
+              0.87,
+              20.0
+            ],
+            [
+              0.88,
+              10.0
+            ],
+            [
+              0.89,
+              5.0
+            ]
+          ],
+          "bids": [
+            [
+              0.62,
+              20.0
+            ],
+            [
+              0.39,
+              5.0
+            ],
+            [
+              0.19,
+              30.0
+            ],
+            [
+              0.18,
+              10.0
+            ],
+            [
+              0.08,
+              30.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796011318206",
+          "hash": "ee632551bc574d9f63a1538e78f9b698a2b71e30"
+        }
+      },
+      "opened": "2026-11-30T04:01:58.457334+00:00",
+      "ends": "2026-12-01T00:00:04.379877+00:00"
     }
   ]
 }
