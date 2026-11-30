@@ -1,5 +1,5 @@
 {
-  "cash": 45.96842848317781,
+  "cash": 44.95042848317781,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -6205,6 +6205,116 @@
       "stops": {},
       "closed": "2026-11-28T08:46:07.673442+00:00",
       "pnl": -1.0245
+    },
+    {
+      "asset": "107705172140258628587914531459787333115119475955234972967321381096511819645583",
+      "condition": "0x8f26232b8e2b93979c9da890c107fac567492208e854f4b7977783d4f27bbe01",
+      "title": "Counter-Strike: Without a Roof vs Marsborne (BO3) - CROSSFIRE Playoffs",
+      "outcome": "Marsborne",
+      "event": "cs2-withou-mars-2026-11-30",
+      "price": 0.64,
+      "shares": 1.5625,
+      "stake": 1.0,
+      "fee": 0.018,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "bloodmaster"
+      ],
+      "holders": {
+        "0x58f8f1138be2192696378629fc9aa23c7910dc70": {
+          "name": "bloodmaster",
+          "size": 81.94,
+          "entry": 0.5499,
+          "win_rate": 0.7543859649122807,
+          "roi": 0.1562262441464961,
+          "n": 57,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "0fa2bcf8b819",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-11-30T16:01:41.131044+00:00",
+        "book": {
+          "asks": [
+            [
+              0.64,
+              5.0
+            ],
+            [
+              0.65,
+              5.0
+            ],
+            [
+              0.66,
+              20.0
+            ],
+            [
+              0.68,
+              218.33
+            ],
+            [
+              0.73,
+              302.0
+            ]
+          ],
+          "bids": [
+            [
+              0.59,
+              20.0
+            ],
+            [
+              0.58,
+              17.71
+            ],
+            [
+              0.57,
+              70.0
+            ],
+            [
+              0.56,
+              166.0
+            ],
+            [
+              0.54,
+              302.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796054460094",
+          "hash": "30e706596ae28ae9cb86376d9fd2fff982b7f2c1"
+        }
+      },
+      "opened": "2026-11-30T16:01:41.131111+00:00",
+      "ends": "2026-12-02T00:00:04.716697+00:00"
     }
   ],
   "auto": {
