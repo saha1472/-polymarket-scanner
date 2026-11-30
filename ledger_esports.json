@@ -1,5 +1,5 @@
 {
-  "cash": 44.95042848317781,
+  "cash": 43.93592848317781,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -6316,6 +6316,131 @@
       "opened": "2026-11-30T16:01:41.131111+00:00",
       "ends": "2026-12-02T00:00:04.716697+00:00",
       "stops": {}
+    },
+    {
+      "asset": "63811045443506922873392713223250899968197614906755243664068029233220274364630",
+      "condition": "0xec15e52d0cae0a8944954b0b60f80452b80221a7d4d1de7eb97b167d8c1fc168",
+      "title": "Dota 2: Zero Tenacity vs Amaru Gaming - Game 2 Winner",
+      "outcome": "Zero Tenacity",
+      "event": "dota2-z10-amaru-2026-11-30",
+      "price": 0.71,
+      "shares": 1.4084507042253522,
+      "stake": 1.0,
+      "fee": 0.014500000000000002,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "DotaBotReborn"
+      ],
+      "holders": {
+        "0x3231d2d67053e5dc3715f6429124741e52866e75": {
+          "name": "DotaBotReborn",
+          "size": 284.5781,
+          "entry": 0.64,
+          "win_rate": 0.6042402826855123,
+          "roi": 0.10899381704519888,
+          "n": 283,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 2883.96,
+        "trades": 47,
+        "wallets": 35,
+        "ours_share": 0.5904,
+        "side_share": 0.5904,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.1699,
+        "top_wallet_usd": 490.0,
+        "price_move": 0.0409,
+        "window_h": 6,
+        "reached_back_h": 1.07,
+        "truncated": false,
+        "flags": []
+      },
+      "audit": {
+        "code": "9d30cb767ac6",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-11-30T20:01:51.967449+00:00",
+        "book": {
+          "asks": [
+            [
+              0.71,
+              15.33
+            ],
+            [
+              0.72,
+              83.05
+            ],
+            [
+              0.73,
+              141.3
+            ],
+            [
+              0.74,
+              193.33
+            ],
+            [
+              0.75,
+              126.56
+            ]
+          ],
+          "bids": [
+            [
+              0.68,
+              108.65
+            ],
+            [
+              0.67,
+              106.52
+            ],
+            [
+              0.66,
+              688.27
+            ],
+            [
+              0.65,
+              98.97
+            ],
+            [
+              0.64,
+              160.91
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796068906821",
+          "hash": "b284c84899cc3e20785e953bfaf206efbf73033b"
+        }
+      },
+      "opened": "2026-11-30T20:01:51.967585+00:00",
+      "ends": "2026-12-01T00:00:05.758923+00:00"
     }
   ],
   "auto": {
