@@ -1,5 +1,5 @@
 {
-  "cash": 55.47862698386515,
+  "cash": 55.94381521915926,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -8791,7 +8791,7 @@
       "order": "market",
       "fee_rate": 0.01,
       "fee_src": "market",
-      "status": "open",
+      "status": "won",
       "traders": [
         "quqqq"
       ],
@@ -8888,7 +8888,9 @@
       },
       "opened": "2026-11-29T19:25:32.272389+00:00",
       "ends": "2026-11-30T00:00:13.507913+00:00",
-      "stops": {}
+      "stops": {},
+      "closed": "2026-11-30T21:31:30.119405+00:00",
+      "pnl": 0.46738823529411755
     },
     {
       "asset": "31374087977620285259799292485264975751337199737696067949382815031128691072593",
@@ -9000,6 +9002,116 @@
       "opened": "2026-11-30T08:01:55.131229+00:00",
       "ends": "2026-12-01T00:00:07.228106+00:00",
       "stops": {}
+    },
+    {
+      "asset": "64931987632376884419208493546340666372407484047785791997131513886523861725873",
+      "condition": "0x7d63e42466b21604b9e86f936eea608f90c35557c936a41eaf0b8e59018aa39b",
+      "title": "Will the highest temperature in Amsterdam be 8\u00b0C on December 1?",
+      "outcome": "No",
+      "event": "highest-temperature-in-amsterdam-on-december-1-2026",
+      "price": 0.46,
+      "shares": 2.1739130434782608,
+      "stake": 1.0,
+      "fee": 0.0054,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "quqqq"
+      ],
+      "holders": {
+        "0x1b29fd072a61e82c870034e25bd81169ef70f288": {
+          "name": "quqqq",
+          "size": 881.0493,
+          "entry": 0.6106,
+          "win_rate": 0.5869565217391305,
+          "roi": 0.12458786613692882,
+          "n": 230,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "85c8d130d830",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-11-30T21:32:18.459870+00:00",
+        "book": {
+          "asks": [
+            [
+              0.46,
+              72.56
+            ],
+            [
+              0.48,
+              91.0
+            ],
+            [
+              0.49,
+              8.97
+            ],
+            [
+              0.5,
+              25.93
+            ],
+            [
+              0.54,
+              5.0
+            ]
+          ],
+          "bids": [
+            [
+              0.44,
+              40.0
+            ],
+            [
+              0.43,
+              80.0
+            ],
+            [
+              0.42,
+              399.12
+            ],
+            [
+              0.41,
+              73910.22
+            ],
+            [
+              0.4,
+              250.79
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796074337507",
+          "hash": "a94fe3e9ccb6b32c03f12e3a0c20ec205bf30309"
+        }
+      },
+      "opened": "2026-11-30T21:32:18.459931+00:00",
+      "ends": "2026-12-01T00:00:11.670225+00:00"
     }
   ],
   "paused": false,
