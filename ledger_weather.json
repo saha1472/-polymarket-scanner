@@ -1,5 +1,5 @@
 {
-  "cash": 56.481326983865145,
+  "cash": 55.47862698386515,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -8889,6 +8889,116 @@
       "opened": "2026-11-29T19:25:32.272389+00:00",
       "ends": "2026-11-30T00:00:13.507913+00:00",
       "stops": {}
+    },
+    {
+      "asset": "31374087977620285259799292485264975751337199737696067949382815031128691072593",
+      "condition": "0x25ff6e8bfbabde0215a0636f869e2887f611a606a5b0ddb6a1c74f52541ac8dc",
+      "title": "Will the highest temperature in Karachi be 30\u00b0C on December 1?",
+      "outcome": "Yes",
+      "event": "highest-temperature-in-karachi-on-december-1-2026",
+      "price": 0.73,
+      "shares": 1.36986301369863,
+      "stake": 1.0,
+      "fee": 0.0026999999999999997,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "quqqq"
+      ],
+      "holders": {
+        "0x1b29fd072a61e82c870034e25bd81169ef70f288": {
+          "name": "quqqq",
+          "size": 1170.9488,
+          "entry": 0.7019,
+          "win_rate": 0.584070796460177,
+          "roi": 0.11761587596964931,
+          "n": 226,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "bbcf4ed23df0",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-11-30T08:01:55.131162+00:00",
+        "book": {
+          "asks": [
+            [
+              0.73,
+              5.0
+            ],
+            [
+              0.74,
+              30.0
+            ],
+            [
+              0.75,
+              5.0
+            ],
+            [
+              0.76,
+              35.0
+            ],
+            [
+              0.77,
+              52.0
+            ]
+          ],
+          "bids": [
+            [
+              0.64,
+              5.0
+            ],
+            [
+              0.63,
+              300.0
+            ],
+            [
+              0.55,
+              20.0
+            ],
+            [
+              0.54,
+              122.0
+            ],
+            [
+              0.48,
+              20.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796025705895",
+          "hash": "74b1fba4005a4de6a7949354bd369e029919913f"
+        }
+      },
+      "opened": "2026-11-30T08:01:55.131229+00:00",
+      "ends": "2026-12-01T00:00:07.228106+00:00"
     }
   ],
   "paused": false,
