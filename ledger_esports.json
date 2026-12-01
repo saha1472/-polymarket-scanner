@@ -1,5 +1,5 @@
 {
-  "cash": 43.38949890571302,
+  "cash": 42.372498905713016,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -6678,6 +6678,131 @@
       "opened": "2026-12-01T14:47:26.756381+00:00",
       "ends": "2026-12-02T00:00:06.108540+00:00",
       "stops": {}
+    },
+    {
+      "asset": "69686914847496400427593242275464706007734090877465086316942759241323340431496",
+      "condition": "0xa82b3e6952bd4dbeab3297dbb9bea596b36974af829e17cad3397156dd203cfb",
+      "title": "Counter-Strike: MOUZ vs FUT Esports (BO3) - PGL Major Singapore Stage 3",
+      "outcome": "MOUZ",
+      "event": "cs2-mouz-fut-2026-12-01",
+      "price": 0.66,
+      "shares": 1.5151515151515151,
+      "stake": 1.0,
+      "fee": 0.016999999999999998,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "randomrandomrandom"
+      ],
+      "holders": {
+        "0x9bad4efb6ef620206318b540931759f472a8861f": {
+          "name": "randomrandomrandom",
+          "size": 2905.93,
+          "entry": 0.6499,
+          "win_rate": 0.6774193548387096,
+          "roi": 0.28401466087214167,
+          "n": 31,
+          "alt": false
+        }
+      },
+      "flow": {
+        "usd": 8732.18,
+        "trades": 47,
+        "wallets": 42,
+        "ours_share": 0.6076,
+        "side_share": 0.6076,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.2163,
+        "top_wallet_usd": 1888.85,
+        "price_move": 0.02,
+        "window_h": 6,
+        "reached_back_h": 5.75,
+        "truncated": false,
+        "flags": []
+      },
+      "audit": {
+        "code": "4154f472e8dc",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-01T20:47:04.831651+00:00",
+        "book": {
+          "asks": [
+            [
+              0.66,
+              15221.57
+            ],
+            [
+              0.67,
+              31910.75
+            ],
+            [
+              0.68,
+              12992.27
+            ],
+            [
+              0.69,
+              14068.0
+            ],
+            [
+              0.7,
+              3650.0
+            ]
+          ],
+          "bids": [
+            [
+              0.65,
+              49563.52
+            ],
+            [
+              0.64,
+              85362.81
+            ],
+            [
+              0.63,
+              88951.0
+            ],
+            [
+              0.62,
+              11509.54
+            ],
+            [
+              0.61,
+              37017.37
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796158021494",
+          "hash": "e49ba16dbaab0e546fc82434639b05916f2c72d3"
+        }
+      },
+      "opened": "2026-12-01T20:47:04.831738+00:00",
+      "ends": "2026-12-02T00:00:06.306863+00:00"
     }
   ],
   "auto": {
