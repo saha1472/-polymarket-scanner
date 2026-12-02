@@ -1,5 +1,5 @@
 {
-  "cash": 43.934998905713016,
+  "cash": 42.927498905713016,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -6808,6 +6808,131 @@
       "stops": {},
       "closed": "2026-12-02T09:31:16.488242+00:00",
       "pnl": -1.017
+    },
+    {
+      "asset": "43393662992813545521704988143825245504753076049870732420935342025427743570394",
+      "condition": "0x0ef77e1269b1cedd746c39ffd59f343bdfc6d30093edbcc38aacf050eb094fc8",
+      "title": "Games Total: O/U 2.5",
+      "outcome": "Under",
+      "event": "dota2-pari-lynx-2026-12-02",
+      "price": 0.85,
+      "shares": 1.1764705882352942,
+      "stake": 1.0,
+      "fee": 0.0075000000000000015,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "bloodmaster"
+      ],
+      "holders": {
+        "0x58f8f1138be2192696378629fc9aa23c7910dc70": {
+          "name": "bloodmaster",
+          "size": 88.99,
+          "entry": 0.8299,
+          "win_rate": 0.7205882352941176,
+          "roi": 0.1465942306669621,
+          "n": 68,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 126.36,
+        "trades": 3,
+        "wallets": 3,
+        "ours_share": 1.0,
+        "side_share": 1.0,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.5845,
+        "top_wallet_usd": 73.86,
+        "price_move": 0.01,
+        "window_h": 6,
+        "reached_back_h": 5.88,
+        "truncated": false,
+        "flags": []
+      },
+      "audit": {
+        "code": "d832c7763972",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-02T14:46:25.862635+00:00",
+        "book": {
+          "asks": [
+            [
+              0.85,
+              243.18
+            ],
+            [
+              0.86,
+              44.0
+            ],
+            [
+              0.87,
+              44.0
+            ],
+            [
+              0.89,
+              18.18
+            ],
+            [
+              0.9,
+              185.1
+            ]
+          ],
+          "bids": [
+            [
+              0.83,
+              33.21
+            ],
+            [
+              0.82,
+              44.0
+            ],
+            [
+              0.81,
+              54.0
+            ],
+            [
+              0.8,
+              49.0
+            ],
+            [
+              0.79,
+              261.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796222781602",
+          "hash": "0b4cccaca4fde65c18dc49e8b8d378675beec291"
+        }
+      },
+      "opened": "2026-12-02T14:46:25.862685+00:00",
+      "ends": "2026-12-03T00:00:16.078987+00:00"
     }
   ],
   "auto": {
