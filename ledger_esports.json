@@ -1,5 +1,5 @@
 {
-  "cash": 44.162066806947585,
+  "cash": 43.14756680694759,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -6936,6 +6936,133 @@
       "opened": "2026-12-02T14:46:25.862685+00:00",
       "ends": "2026-12-03T00:00:16.078987+00:00",
       "stops": {}
+    },
+    {
+      "asset": "96829776233611717661032633833845718759913145995409861219717745012864653734893",
+      "condition": "0x9b0ba65786f0e1dded37ee38c6f34a3033936eaf9719bcec2fad782353bac29d",
+      "title": "Dota 2: Natus Vincere vs Yellow Submarine - Game 2 Winner",
+      "outcome": "Natus Vincere",
+      "event": "dota2-navi-yes-2026-12-02",
+      "price": 0.71,
+      "shares": 1.4084507042253522,
+      "stake": 1.0,
+      "fee": 0.014500000000000002,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592"
+      ],
+      "holders": {
+        "0xe16d3f2a5807999b358affd9445c3a09e45e5e30": {
+          "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
+          "size": 14038.5132,
+          "entry": 0.72,
+          "win_rate": 0.5884353741496599,
+          "roi": 0.10784396017728712,
+          "n": 588,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 104626.65,
+        "trades": 121,
+        "wallets": 81,
+        "ours_share": 0.8466,
+        "side_share": 0.8466,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.5647,
+        "top_wallet_usd": 59079.15,
+        "price_move": 0.0252,
+        "window_h": 6,
+        "reached_back_h": 1.62,
+        "truncated": false,
+        "flags": [
+          "whale"
+        ]
+      },
+      "audit": {
+        "code": "ea488d0c273c",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-02T19:16:31.380499+00:00",
+        "book": {
+          "asks": [
+            [
+              0.71,
+              87.93
+            ],
+            [
+              0.72,
+              250.0
+            ],
+            [
+              0.73,
+              1787.0
+            ],
+            [
+              0.74,
+              1689.0
+            ],
+            [
+              0.75,
+              2100.18
+            ]
+          ],
+          "bids": [
+            [
+              0.7,
+              6477.99
+            ],
+            [
+              0.69,
+              58351.27
+            ],
+            [
+              0.68,
+              4075.88
+            ],
+            [
+              0.67,
+              1627.39
+            ],
+            [
+              0.66,
+              1316.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796238991142",
+          "hash": "75633e581b3f3fba72a04edbcbe0d31d858735ba"
+        }
+      },
+      "opened": "2026-12-02T19:16:31.380597+00:00",
+      "ends": "2026-12-03T00:00:07.874983+00:00"
     }
   ],
   "auto": {
