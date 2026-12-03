@@ -1,5 +1,5 @@
 {
-  "cash": 43.175554766074896,
+  "cash": 42.154554766074895,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -7555,7 +7555,133 @@
         }
       },
       "opened": "2026-12-03T18:01:37.171463+00:00",
-      "ends": "2026-12-04T00:00:05.543353+00:00"
+      "ends": "2026-12-04T00:00:05.543353+00:00",
+      "stops": {}
+    },
+    {
+      "asset": "459995767611210203789917966204991509668725416441174221419672491525589172224",
+      "condition": "0x0104592f4e1d72718ace7c93561a966bdc000000000000000000000000000000",
+      "title": "Dota 2: Team Resilience vs CyberHero (BO3) - DreamLeague Group Stage",
+      "outcome": "Team Resilience",
+      "event": "dota2-tr7-ch1-2026-12-03",
+      "price": 0.58,
+      "shares": 1.7241379310344829,
+      "stake": 1.0,
+      "fee": 0.021000000000000005,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592"
+      ],
+      "holders": {
+        "0xe16d3f2a5807999b358affd9445c3a09e45e5e30": {
+          "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
+          "size": 1734.3793,
+          "entry": 0.5765,
+          "win_rate": 0.5916666666666667,
+          "roi": 0.12223123319172843,
+          "n": 600,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 3018.76,
+        "trades": 23,
+        "wallets": 22,
+        "ours_share": 0.5658,
+        "side_share": 0.5658,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.3313,
+        "top_wallet_usd": 1000.0,
+        "price_move": 0.02,
+        "window_h": 6,
+        "reached_back_h": 5.1,
+        "truncated": false,
+        "flags": []
+      },
+      "audit": {
+        "code": "20f7293a81e1",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-03T18:17:04.895030+00:00",
+        "book": {
+          "asks": [
+            [
+              0.58,
+              156.86
+            ],
+            [
+              0.59,
+              1652.69
+            ],
+            [
+              0.6,
+              856.03
+            ],
+            [
+              0.61,
+              837.57
+            ],
+            [
+              0.62,
+              1035.32
+            ]
+          ],
+          "bids": [
+            [
+              0.57,
+              1857.13
+            ],
+            [
+              0.56,
+              1706.92
+            ],
+            [
+              0.55,
+              1329.23
+            ],
+            [
+              0.54,
+              831.0
+            ],
+            [
+              0.53,
+              2217.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796321821883",
+          "hash": "aac584497ea085e05b2fc1c1e009ffc4d4533ff7"
+        }
+      },
+      "opened": "2026-12-03T18:17:04.895133+00:00",
+      "ends": "2026-12-04T00:00:07.953605+00:00"
     }
   ],
   "auto": {
