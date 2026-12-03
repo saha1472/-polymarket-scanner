@@ -1,5 +1,5 @@
 {
-  "cash": 42.154554766074895,
+  "cash": 41.55961428988442,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -7443,13 +7443,13 @@
       "outcome": "Team Tidebound",
       "event": "dota2-legion1-tt2-2026-12-03",
       "price": 0.42,
-      "shares": 2.380952380952381,
+      "shares": 0.0,
       "stake": 1.0,
       "fee": 0.029000000000000005,
       "order": "market",
       "fee_rate": 0.05,
       "fee_src": "market",
-      "status": "open",
+      "status": "stopped",
       "traders": [
         "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592"
       ],
@@ -7567,8 +7567,101 @@
           "time": "2026-12-03T18:46:10.098222+00:00",
           "bid": 0.26992000000000005,
           "pnl": -0.3863333333333333
+        },
+        "0.4": {
+          "time": "2026-12-03T19:01:28.479243+00:00",
+          "bid": 0.182305,
+          "pnl": -0.5949404761904763
         }
-      }
+      },
+      "orig_shares": 2.380952380952381,
+      "stop_audit": [
+        {
+          "code": "b3ffb987f985",
+          "scan": "ESPORTS",
+          "settings": {
+            "min_price": 0.4,
+            "max_price": 0.9,
+            "fee_rate": 0.05,
+            "max_bet": 1.0,
+            "max_chase": 0.1,
+            "hours": [
+              0.5,
+              36
+            ],
+            "min_return_if_win": 0.03,
+            "min_traders_agree": 1,
+            "trader_bar": {
+              "win_rate": 0.58,
+              "roi": 0.1,
+              "n": 30,
+              "days": 30,
+              "min_days": 7
+            },
+            "real_stop": 0.4,
+            "per_event": 1,
+            "per_trader": 2,
+            "daily_loss_limit": 3.0
+          },
+          "time": "2026-12-03T19:01:28.481771+00:00",
+          "book": {
+            "asks": [
+              [
+                0.21,
+                10.0
+              ],
+              [
+                0.22,
+                82.07
+              ],
+              [
+                0.23,
+                93.91
+              ],
+              [
+                0.24,
+                255.0
+              ],
+              [
+                0.25,
+                361.07
+              ]
+            ],
+            "bids": [
+              [
+                0.19,
+                21.53
+              ],
+              [
+                0.18,
+                644.96
+              ],
+              [
+                0.17,
+                2027.58
+              ],
+              [
+                0.16,
+                1466.43
+              ],
+              [
+                0.15,
+                2134.0
+              ]
+            ],
+            "min_order_size": "5",
+            "tick_size": "0.01",
+            "timestamp": "1796324488278",
+            "hash": "12861c9e19433021c5210619559931d2364bff56"
+          },
+          "sold": 2.380952380952381,
+          "cash": 0.4340595238095238,
+          "avg_price": 0.182305
+        }
+      ],
+      "recovered": 0.4340595238095238,
+      "pnl": -0.5949404761904763,
+      "closed": "2026-12-03T19:01:28.481849+00:00"
     },
     {
       "asset": "459995767611210203789917966204991509668725416441174221419672491525589172224",
@@ -7695,6 +7788,133 @@
       "opened": "2026-12-03T18:17:04.895133+00:00",
       "ends": "2026-12-04T00:00:07.953605+00:00",
       "stops": {}
+    },
+    {
+      "asset": "463631163987624809478685798677889900924683815807757892482428085433196871681",
+      "condition": "0x010667eba6b0a15b254048fdb553ed6e72000000000000000000000000000000",
+      "title": "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
+      "outcome": "Yellow Submarine",
+      "event": "dota2-frogli-yes-2026-12-03",
+      "price": 0.42,
+      "shares": 2.380952380952381,
+      "stake": 1.0,
+      "fee": 0.029000000000000005,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592"
+      ],
+      "holders": {
+        "0xe16d3f2a5807999b358affd9445c3a09e45e5e30": {
+          "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
+          "size": 38461.5384,
+          "entry": 0.3899,
+          "win_rate": 0.5900826446280992,
+          "roi": 0.12494113397783026,
+          "n": 605,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 63198.9,
+        "trades": 167,
+        "wallets": 82,
+        "ours_share": 0.7857,
+        "side_share": 0.7857,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.2373,
+        "top_wallet_usd": 15000.0,
+        "price_move": 0.14,
+        "window_h": 6,
+        "reached_back_h": 5.86,
+        "truncated": false,
+        "flags": [
+          "fast_move"
+        ]
+      },
+      "audit": {
+        "code": "b3ffb987f985",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-03T19:01:40.924866+00:00",
+        "book": {
+          "asks": [
+            [
+              0.42,
+              5.0
+            ],
+            [
+              0.43,
+              205.12
+            ],
+            [
+              0.44,
+              597.0
+            ],
+            [
+              0.45,
+              994.99
+            ],
+            [
+              0.46,
+              1750.6
+            ]
+          ],
+          "bids": [
+            [
+              0.4,
+              12.3
+            ],
+            [
+              0.39,
+              125.0
+            ],
+            [
+              0.38,
+              250.0
+            ],
+            [
+              0.37,
+              429.0
+            ],
+            [
+              0.36,
+              418.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796324500684",
+          "hash": "75847496ce52c182e7be9d74100bf7e35d8e2cca"
+        }
+      },
+      "opened": "2026-12-03T19:01:40.924949+00:00",
+      "ends": "2026-12-04T00:00:06.751721+00:00"
     }
   ],
   "auto": {
