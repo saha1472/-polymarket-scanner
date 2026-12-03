@@ -1,5 +1,5 @@
 {
-  "cash": 56.10739097112733,
+  "cash": 56.439224304460666,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -9488,7 +9488,7 @@
       "order": "market",
       "fee_rate": 0.01,
       "fee_src": "market",
-      "status": "open",
+      "status": "won",
       "traders": [
         "quqqq"
       ],
@@ -9584,7 +9584,9 @@
       },
       "opened": "2026-12-02T08:17:20.720560+00:00",
       "ends": "2026-12-03T00:00:12.482464+00:00",
-      "stops": {}
+      "stops": {},
+      "closed": "2026-12-03T21:31:17.659117+00:00",
+      "pnl": 0.33083333333333326
     },
     {
       "asset": "1002136409325842844288244665680595408675439418418432009712197250309913839105",
@@ -9931,6 +9933,116 @@
           "pnl": -0.43502553191489357
         }
       }
+    },
+    {
+      "asset": "1161904216540892965222561446573861512334346022424857122477314229493758428929",
+      "condition": "0x02919d4eaa3f7db8473fc0f4d11c7b3c2e000b00000000000000000000000700",
+      "title": "Will the highest temperature in Hong Kong be 26\u00b0C on December 4?",
+      "outcome": "No",
+      "event": "highest-temperature-in-hong-kong-on-december-4-2026",
+      "price": 0.85,
+      "shares": 1.1764705882352942,
+      "stake": 1.0,
+      "fee": 0.0015000000000000002,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "quqqq"
+      ],
+      "holders": {
+        "0x1b29fd072a61e82c870034e25bd81169ef70f288": {
+          "name": "quqqq",
+          "size": 478.2235,
+          "entry": 0.8385,
+          "win_rate": 0.5818965517241379,
+          "roi": 0.1062912158781086,
+          "n": 232,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "2b3c3b48b71b",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-03T21:32:05.027158+00:00",
+        "book": {
+          "asks": [
+            [
+              0.85,
+              124.33
+            ],
+            [
+              0.86,
+              19.44
+            ],
+            [
+              0.87,
+              9.43
+            ],
+            [
+              0.88,
+              10.0
+            ],
+            [
+              0.89,
+              10.0
+            ]
+          ],
+          "bids": [
+            [
+              0.8,
+              5.0
+            ],
+            [
+              0.79,
+              165.23
+            ],
+            [
+              0.78,
+              19.54
+            ],
+            [
+              0.77,
+              120.8
+            ],
+            [
+              0.76,
+              118.09
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796333522158",
+          "hash": "19c513d4c6fe66e81ab7c4ffd84fff1339fc0b61"
+        }
+      },
+      "opened": "2026-12-03T21:32:05.027217+00:00",
+      "ends": "2026-12-04T00:00:13.464331+00:00"
     }
   ],
   "paused": false,
