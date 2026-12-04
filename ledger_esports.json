@@ -1,5 +1,5 @@
 {
-  "cash": 44.957656656665804,
+  "cash": 43.9291566566658,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -8092,6 +8092,134 @@
       "stops": {},
       "closed": "2026-12-04T02:01:35.394225+00:00",
       "pnl": 1.351952380952381
+    },
+    {
+      "asset": "589436928236733862289062977801181529527399082615949073288964627052531548160",
+      "condition": "0x014d9c06cbeca99f3cfd060c84cc5286a5000000000000000000000000000000",
+      "title": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
+      "outcome": "Team Tidebound",
+      "event": "dota2-tt2-frogli-2026-12-04",
+      "price": 0.43,
+      "shares": 2.3255813953488373,
+      "stake": 1.0,
+      "fee": 0.028500000000000004,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592"
+      ],
+      "holders": {
+        "0xe16d3f2a5807999b358affd9445c3a09e45e5e30": {
+          "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
+          "size": 4761.9047,
+          "entry": 0.4199,
+          "win_rate": 0.5889967637540453,
+          "roi": 0.11432491967663595,
+          "n": 618,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 3596.17,
+        "trades": 32,
+        "wallets": 21,
+        "ours_share": 0.8785,
+        "side_share": 0.8785,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.5561,
+        "top_wallet_usd": 2000.0,
+        "price_move": 0.03,
+        "window_h": 6,
+        "reached_back_h": 4.75,
+        "truncated": false,
+        "flags": [
+          "whale"
+        ]
+      },
+      "audit": {
+        "code": "a6e11f278a31",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-04T17:13:09.843608+00:00",
+        "trigger_sha": "f254002422ed",
+        "book": {
+          "asks": [
+            [
+              0.43,
+              5371.23
+            ],
+            [
+              0.44,
+              12566.32
+            ],
+            [
+              0.45,
+              641.0
+            ],
+            [
+              0.46,
+              178.0
+            ],
+            [
+              0.47,
+              600.5
+            ]
+          ],
+          "bids": [
+            [
+              0.42,
+              287.81
+            ],
+            [
+              0.41,
+              2569.24
+            ],
+            [
+              0.4,
+              96.0
+            ],
+            [
+              0.39,
+              413.82
+            ],
+            [
+              0.38,
+              2588.4
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796404389000",
+          "hash": "af4d2a29b1b94156cc7e9d2dcd74f518c299cd57"
+        }
+      },
+      "opened": "2026-12-04T17:13:09.843670+00:00",
+      "ends": "2026-12-05T00:00:06.744176+00:00"
     }
   ],
   "auto": {
