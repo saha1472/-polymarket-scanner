@@ -1,5 +1,5 @@
 {
-  "cash": 45.640809480586064,
+  "cash": 44.627309480586064,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -8500,6 +8500,133 @@
       "opened": "2026-12-05T16:46:08.628175+00:00",
       "ends": "2026-12-06T00:00:04.506033+00:00",
       "stops": {}
+    },
+    {
+      "asset": "720542744469717278228880569910342000299857295610601596175939794836731723776",
+      "condition": "0x0197d00fcbd3f0bac2b040556da2467630000000000000000000000000000000",
+      "title": "Counter-Strike: BIG vs SAW (BO3) - ROG Journey Playoffs",
+      "outcome": "BIG",
+      "event": "cs2-big5-saw2-2026-12-05",
+      "price": 0.73,
+      "shares": 1.36986301369863,
+      "stake": 1.0,
+      "fee": 0.0135,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "CUTJALENHURTS"
+      ],
+      "holders": {
+        "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
+          "name": "CUTJALENHURTS",
+          "size": 32499.9826,
+          "entry": 0.7,
+          "win_rate": 0.5934065934065934,
+          "roi": 0.15977001677369143,
+          "n": 91,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 102601.68,
+        "trades": 137,
+        "wallets": 95,
+        "ours_share": 0.469,
+        "side_share": 0.531,
+        "ours_is_bigger": false,
+        "top_wallet_share": 0.43,
+        "top_wallet_usd": 44121.57,
+        "price_move": 0.04,
+        "window_h": 6,
+        "reached_back_h": 1.76,
+        "truncated": false,
+        "flags": [
+          "whale"
+        ]
+      },
+      "audit": {
+        "code": "ecce3baf855e",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-05T18:01:30.118187+00:00",
+        "book": {
+          "asks": [
+            [
+              0.73,
+              4486.8
+            ],
+            [
+              0.74,
+              672.86
+            ],
+            [
+              0.75,
+              300.0
+            ],
+            [
+              0.76,
+              1347.0
+            ],
+            [
+              0.77,
+              258.0
+            ]
+          ],
+          "bids": [
+            [
+              0.72,
+              133.65
+            ],
+            [
+              0.71,
+              1039.15
+            ],
+            [
+              0.7,
+              6498.0
+            ],
+            [
+              0.69,
+              5334.82
+            ],
+            [
+              0.68,
+              968.86
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796493689062",
+          "hash": "e0db1f91056bc6c7ff293a04854d66415196af48"
+        }
+      },
+      "opened": "2026-12-05T18:01:30.118285+00:00",
+      "ends": "2026-12-06T00:00:04.901702+00:00"
     }
   ],
   "auto": {
