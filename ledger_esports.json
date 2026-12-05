@@ -1,5 +1,5 @@
 {
-  "cash": 44.627309480586064,
+  "cash": 43.603809480586065,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -8626,7 +8626,135 @@
         }
       },
       "opened": "2026-12-05T18:01:30.118285+00:00",
-      "ends": "2026-12-06T00:00:04.901702+00:00"
+      "ends": "2026-12-06T00:00:04.901702+00:00",
+      "stops": {}
+    },
+    {
+      "asset": "514734373420295052935534254207612054744272231874154884268426495360698941441",
+      "condition": "0x0123544f09e235cf305ed22454e1af856a000000000000000000000000000000",
+      "title": "Dota 2: PARIVISION vs 1win - Game 1 Winner",
+      "outcome": "1win",
+      "event": "dota2-pari-1win-2026-12-05",
+      "price": 0.53,
+      "shares": 1.8867924528301885,
+      "stake": 1.0,
+      "fee": 0.023499999999999997,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592"
+      ],
+      "holders": {
+        "0xe16d3f2a5807999b358affd9445c3a09e45e5e30": {
+          "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
+          "size": 31621.5203,
+          "entry": 0.4943,
+          "win_rate": 0.5897035881435257,
+          "roi": 0.11613041182072244,
+          "n": 641,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 49203.19,
+        "trades": 117,
+        "wallets": 73,
+        "ours_share": 0.581,
+        "side_share": 0.581,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.3177,
+        "top_wallet_usd": 15633.36,
+        "price_move": 0.12,
+        "window_h": 6,
+        "reached_back_h": 2.48,
+        "truncated": false,
+        "flags": [
+          "fast_move"
+        ]
+      },
+      "audit": {
+        "code": "6f87c145486f",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-05T18:16:23.831075+00:00",
+        "book": {
+          "asks": [
+            [
+              0.53,
+              9911.01
+            ],
+            [
+              0.54,
+              13423.11
+            ],
+            [
+              0.55,
+              4227.15
+            ],
+            [
+              0.56,
+              3604.75
+            ],
+            [
+              0.57,
+              1001.26
+            ]
+          ],
+          "bids": [
+            [
+              0.52,
+              756.16
+            ],
+            [
+              0.51,
+              91571.38
+            ],
+            [
+              0.5,
+              10366.43
+            ],
+            [
+              0.49,
+              8941.91
+            ],
+            [
+              0.48,
+              5095.04
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796494583606",
+          "hash": "9910d70b18a1933aa2de1b6fb4a2a2f6bb285e9c"
+        }
+      },
+      "opened": "2026-12-05T18:16:23.831169+00:00",
+      "ends": "2026-12-06T00:00:06.261763+00:00"
     }
   ],
   "auto": {
