@@ -1,5 +1,5 @@
 {
-  "cash": 52.63475377305969,
+  "cash": 52.94614324674391,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -10062,7 +10062,7 @@
       "order": "market",
       "fee_rate": 0.01,
       "fee_src": "market",
-      "status": "open",
+      "status": "lost",
       "traders": [
         "METARNostradamus"
       ],
@@ -10174,7 +10174,9 @@
           "bid": 0.2979,
           "pnl": -0.6250113924050633
         }
-      }
+      },
+      "closed": "2026-12-05T15:46:41.803797+00:00",
+      "pnl": -1.0021
     },
     {
       "asset": "1315999199468405866856702945652883275114199213684480823071538856865667482880",
@@ -10300,7 +10302,7 @@
       "order": "market",
       "fee_rate": 0.01,
       "fee_src": "market",
-      "status": "open",
+      "status": "won",
       "traders": [
         "quqqq"
       ],
@@ -10396,7 +10398,9 @@
       },
       "opened": "2026-12-04T22:03:30.790781+00:00",
       "ends": "2026-12-05T00:00:14.538370+00:00",
-      "stops": {}
+      "stops": {},
+      "closed": "2026-12-05T15:46:41.803797+00:00",
+      "pnl": 0.3133894736842106
     },
     {
       "asset": "1097745850011751398545508194163182234910881435704521213484556266322394088960",
@@ -10635,10 +10639,120 @@
           "pnl": -0.6232380952380954
         }
       }
+    },
+    {
+      "asset": "1321198261590907640061112696164973816552964992418504884740889872434108302336",
+      "condition": "0x02ebc58f2e843bf311812b82e6dbeb3e54000b00000000000000000000000400",
+      "title": "Will the lowest temperature in New York City be between 44-45\u00b0F on December 6?",
+      "outcome": "Yes",
+      "event": "lowest-temperature-in-nyc-on-december-6-2026",
+      "price": 0.56,
+      "shares": 1.7857142857142856,
+      "stake": 1.0,
+      "fee": 0.004399999999999999,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "METARNostradamus"
+      ],
+      "holders": {
+        "0x6cd2a3a01603eb9b0b18d2d17a330f7521508eaa": {
+          "name": "METARNostradamus",
+          "size": 108.1395,
+          "entry": 0.4623,
+          "win_rate": 0.737037037037037,
+          "roi": 0.15286996014388604,
+          "n": 540,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "7b4d5eb546c1",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-05T15:47:48.710888+00:00",
+        "book": {
+          "asks": [
+            [
+              0.56,
+              116.6
+            ],
+            [
+              0.57,
+              20.0
+            ],
+            [
+              0.58,
+              11.5
+            ],
+            [
+              0.61,
+              14.9
+            ],
+            [
+              0.64,
+              40.0
+            ]
+          ],
+          "bids": [
+            [
+              0.54,
+              5.0
+            ],
+            [
+              0.53,
+              92.0
+            ],
+            [
+              0.52,
+              52.99
+            ],
+            [
+              0.4,
+              37.0
+            ],
+            [
+              0.39,
+              5.09
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796485662624",
+          "hash": "775cdc981fef4b0efc6a3318453f21f12a9a4e78"
+        }
+      },
+      "opened": "2026-12-05T15:47:48.710949+00:00",
+      "ends": "2026-12-06T00:00:14.719710+00:00"
     }
   ],
   "paused": false,
   "auto": {
-    "reviewed": 70
+    "reviewed": 95
   }
 }
