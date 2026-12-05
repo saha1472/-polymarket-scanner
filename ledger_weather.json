@@ -1,5 +1,5 @@
 {
-  "cash": 52.94614324674391,
+  "cash": 50.93734324674391,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -10750,6 +10750,226 @@
       "opened": "2026-12-05T15:47:48.710949+00:00",
       "ends": "2026-12-06T00:00:14.719710+00:00",
       "stops": {}
+    },
+    {
+      "asset": "1186669298621755381629979009403029103518678884121022584112266107705750455808",
+      "condition": "0x029fa18a9ce04aebc71ee821e129915624000b00000000000000000000000600",
+      "title": "Will the highest temperature in London be 10\u00b0C on December 6?",
+      "outcome": "Yes",
+      "event": "highest-temperature-in-london-on-december-6-2026",
+      "price": 0.52,
+      "shares": 1.923076923076923,
+      "stake": 1.0,
+      "fee": 0.004799999999999999,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "Alen-520"
+      ],
+      "holders": {
+        "0x2b3cbd4d2665523a5ac4b46c315c59b352e02ac6": {
+          "name": "Alen-520",
+          "size": 179.6046,
+          "entry": 0.4454,
+          "win_rate": 0.8135593220338984,
+          "roi": 0.12916774301414544,
+          "n": 59,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "f3f9360cf9a5",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-05T16:48:53.940505+00:00",
+        "book": {
+          "asks": [
+            [
+              0.52,
+              20.0
+            ],
+            [
+              0.53,
+              118.95
+            ],
+            [
+              0.54,
+              10.0
+            ],
+            [
+              0.55,
+              54.82
+            ],
+            [
+              0.56,
+              56.43
+            ]
+          ],
+          "bids": [
+            [
+              0.5,
+              45.0
+            ],
+            [
+              0.49,
+              48.71
+            ],
+            [
+              0.47,
+              33.84
+            ],
+            [
+              0.46,
+              25.0
+            ],
+            [
+              0.45,
+              44.89
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796489323207",
+          "hash": "f230e896bbd3447e7b4e635969bf3a525fd1b4cc"
+        }
+      },
+      "opened": "2026-12-05T16:48:53.940587+00:00",
+      "ends": "2026-12-06T00:00:10.853244+00:00"
+    },
+    {
+      "asset": "1090618228269857021172416313220612254759997884849509567316331793300768949760",
+      "condition": "0x0269449e674c05095373efb5ea9ae747d6000b00000000000000000000000600",
+      "title": "Will the highest temperature in Wellington be 22\u00b0C on December 6?",
+      "outcome": "Yes",
+      "event": "highest-temperature-in-wellington-on-december-6-2026",
+      "price": 0.6,
+      "shares": 1.6666666666666667,
+      "stake": 1.0,
+      "fee": 0.004,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "Alen-520"
+      ],
+      "holders": {
+        "0x2b3cbd4d2665523a5ac4b46c315c59b352e02ac6": {
+          "name": "Alen-520",
+          "size": 154.094,
+          "entry": 0.5191,
+          "win_rate": 0.8135593220338984,
+          "roi": 0.12916774301414544,
+          "n": 59,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "f3f9360cf9a5",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-05T16:48:54.183710+00:00",
+        "book": {
+          "asks": [
+            [
+              0.6,
+              258.66
+            ],
+            [
+              0.61,
+              20.0
+            ],
+            [
+              0.64,
+              60.0
+            ],
+            [
+              0.65,
+              39.03
+            ],
+            [
+              0.66,
+              30.0
+            ]
+          ],
+          "bids": [
+            [
+              0.55,
+              239.06
+            ],
+            [
+              0.54,
+              28.93
+            ],
+            [
+              0.53,
+              8.94
+            ],
+            [
+              0.51,
+              20.0
+            ],
+            [
+              0.48,
+              20.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796489292420",
+          "hash": "cbb2a1a53b6ff2b06cfeea36e859d34bc802b0f8"
+        }
+      },
+      "opened": "2026-12-05T16:48:54.183765+00:00",
+      "ends": "2026-12-06T00:00:11.096407+00:00"
     }
   ],
   "paused": false,
