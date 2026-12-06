@@ -1,5 +1,5 @@
 {
-  "cash": 46.22798168988505,
+  "cash": 45.21498168988505,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -9121,6 +9121,133 @@
       "opened": "2026-12-06T15:33:08.159040+00:00",
       "ends": "2026-12-07T00:00:13.286328+00:00",
       "stops": {}
+    },
+    {
+      "asset": "703286987438505244463848936481935792410690701524914647676435624769133477888",
+      "condition": "0x018e0bdc31ef037fc71a46a7314af3bb1f000000000000000000000000000000",
+      "title": "Dota 2: GamerLegion vs Inner Circle - Game 1 Winner",
+      "outcome": "GamerLegion",
+      "event": "dota2-gl-ic-2026-12-06",
+      "price": 0.74,
+      "shares": 1.3513513513513513,
+      "stake": 1.0,
+      "fee": 0.013000000000000001,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "CUTJALENHURTS"
+      ],
+      "holders": {
+        "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
+          "name": "CUTJALENHURTS",
+          "size": 30000.0,
+          "entry": 0.7433,
+          "win_rate": 0.5833333333333334,
+          "roi": 0.13450336557397816,
+          "n": 96,
+          "alt": false
+        }
+      },
+      "flow": {
+        "usd": 127351.59,
+        "trades": 270,
+        "wallets": 119,
+        "ours_share": 0.802,
+        "side_share": 0.802,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.4905,
+        "top_wallet_usd": 62469.59,
+        "price_move": 0.04,
+        "window_h": 6,
+        "reached_back_h": 0.51,
+        "truncated": false,
+        "flags": [
+          "whale"
+        ]
+      },
+      "audit": {
+        "code": "dc27080478a9",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-06T18:16:18.483816+00:00",
+        "book": {
+          "asks": [
+            [
+              0.74,
+              6332.23
+            ],
+            [
+              0.75,
+              333.0
+            ],
+            [
+              0.76,
+              1639.27
+            ],
+            [
+              0.77,
+              1916.39
+            ],
+            [
+              0.78,
+              1089.68
+            ]
+          ],
+          "bids": [
+            [
+              0.73,
+              586.39
+            ],
+            [
+              0.72,
+              374.21
+            ],
+            [
+              0.71,
+              749.82
+            ],
+            [
+              0.7,
+              440.0
+            ],
+            [
+              0.69,
+              527.77
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796580978212",
+          "hash": "5afbc2dd4079fdef9e3c2adcab4a185fadf6c478"
+        }
+      },
+      "opened": "2026-12-06T18:16:18.483900+00:00",
+      "ends": "2026-12-07T00:00:06.793294+00:00"
     }
   ],
   "auto": {
