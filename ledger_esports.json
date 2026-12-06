@@ -1,5 +1,5 @@
 {
-  "cash": 48.27148168988505,
+  "cash": 46.22798168988505,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -8867,6 +8867,258 @@
       "stops": {},
       "closed": "2026-12-06T00:01:21.603950+00:00",
       "pnl": 0.8632924528301885
+    },
+    {
+      "asset": "751579211505302596216008465942584957618507810414465067895410632285734567936",
+      "condition": "0x01a960f6572740d7c1cdd541dd78c8844b000000000000000000000000000000",
+      "title": "Counter-Strike: Infinite vs UNiTY esports (BO3) - CCT Europe Series #15 Playoffs",
+      "outcome": "Infinite",
+      "event": "cs2-inf6-unity-2026-12-06",
+      "price": 0.46,
+      "shares": 2.1739130434782608,
+      "stake": 1.0,
+      "fee": 0.027000000000000003,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "lllllllIlll"
+      ],
+      "holders": {
+        "0xe40ecff63ec661d218a86c048186ac83389a9770": {
+          "name": "lllllllIlll",
+          "size": 2143.209,
+          "entry": 0.4308,
+          "win_rate": 0.5803921568627451,
+          "roi": 0.11697299578119338,
+          "n": 255,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 1564.09,
+        "trades": 16,
+        "wallets": 14,
+        "ours_share": 0.4431,
+        "side_share": 0.5569,
+        "ours_is_bigger": false,
+        "top_wallet_share": 0.3776,
+        "top_wallet_usd": 590.56,
+        "price_move": 0.031,
+        "window_h": 6,
+        "reached_back_h": 4.58,
+        "truncated": false,
+        "flags": []
+      },
+      "audit": {
+        "code": "8cd65fd3852b",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-06T15:33:07.904276+00:00",
+        "book": {
+          "asks": [
+            [
+              0.46,
+              11.0
+            ],
+            [
+              0.47,
+              309.0
+            ],
+            [
+              0.48,
+              358.0
+            ],
+            [
+              0.49,
+              59.61
+            ],
+            [
+              0.5,
+              480.36
+            ]
+          ],
+          "bids": [
+            [
+              0.45,
+              23994.11
+            ],
+            [
+              0.43,
+              112.0
+            ],
+            [
+              0.42,
+              1480.45
+            ],
+            [
+              0.41,
+              270.0
+            ],
+            [
+              0.4,
+              464.08
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796571187052",
+          "hash": "9eb44a310a1bd88cceda3d66de95c5d41d208bd7"
+        }
+      },
+      "opened": "2026-12-06T15:33:07.904347+00:00",
+      "ends": "2026-12-07T00:00:13.031655+00:00"
+    },
+    {
+      "asset": "617091096525502585859333964510604641651400267616471988102536713277668327424",
+      "condition": "0x015d42dce85cf4b58fa529b6a42d3750d7000000000000000000000000000000",
+      "title": "Counter-Strike: paiN vs Turma do Pagode (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+      "outcome": "paiN",
+      "event": "cs2-pain-tdp-2026-12-06",
+      "price": 0.67,
+      "shares": 1.4925373134328357,
+      "stake": 1.0,
+      "fee": 0.016499999999999997,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "lllllllIlll"
+      ],
+      "holders": {
+        "0xe40ecff63ec661d218a86c048186ac83389a9770": {
+          "name": "lllllllIlll",
+          "size": 809.66,
+          "entry": 0.66,
+          "win_rate": 0.5803921568627451,
+          "roi": 0.11697299578119338,
+          "n": 255,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 3303.32,
+        "trades": 14,
+        "wallets": 11,
+        "ours_share": 0.1658,
+        "side_share": 0.8342,
+        "ours_is_bigger": false,
+        "top_wallet_share": 0.7033,
+        "top_wallet_usd": 2323.36,
+        "price_move": -0.02,
+        "window_h": 6,
+        "reached_back_h": 2.75,
+        "truncated": false,
+        "flags": [
+          "whale"
+        ]
+      },
+      "audit": {
+        "code": "8cd65fd3852b",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-06T15:33:08.158972+00:00",
+        "book": {
+          "asks": [
+            [
+              0.67,
+              43.0
+            ],
+            [
+              0.68,
+              544.03
+            ],
+            [
+              0.69,
+              1035.17
+            ],
+            [
+              0.7,
+              273.07
+            ],
+            [
+              0.71,
+              2395.0
+            ]
+          ],
+          "bids": [
+            [
+              0.66,
+              9495.34
+            ],
+            [
+              0.65,
+              50.6
+            ],
+            [
+              0.64,
+              279.0
+            ],
+            [
+              0.63,
+              85.0
+            ],
+            [
+              0.62,
+              99.46
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796571184804",
+          "hash": "cb5c4647e977ad2199ead55bf04266453c924c09"
+        }
+      },
+      "opened": "2026-12-06T15:33:08.159040+00:00",
+      "ends": "2026-12-07T00:00:13.286328+00:00"
     }
   ],
   "auto": {
