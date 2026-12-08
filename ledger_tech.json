@@ -1,5 +1,5 @@
 {
-  "cash": 52.431330410231666,
+  "cash": 51.42663041023167,
   "bets": [
     {
       "asset": "26922035314154497018737638829774069315488348073215105242613348160492279741517",
@@ -1600,6 +1600,116 @@
       },
       "closed": "2026-12-04T07:16:08.049587+00:00",
       "pnl": 0.3487513513513513
+    },
+    {
+      "asset": "66140994747060510418012146638547176824306472089167243309273142289181416896694",
+      "condition": "0x791bfca85227efc1c8253af00ef983e0746724db7354d727041b531273925265",
+      "title": "Will Jensen Huang rank in Google\u2019s Top 5 Most Searched People of 2026?",
+      "outcome": "Yes",
+      "event": "top-5-most-searched-people-on-google-2026",
+      "price": 0.53,
+      "shares": 1.8867924528301885,
+      "stake": 1.0,
+      "fee": 0.0047,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "Contentious-Dinnerdate"
+      ],
+      "holders": {
+        "0x736539924a5602b37a03a54fc12c1cc8f98964da": {
+          "name": "Contentious-Dinnerdate",
+          "size": 500.0,
+          "entry": 0.76,
+          "win_rate": 0.6666666666666666,
+          "roi": 0.11455796713754,
+          "n": 102,
+          "alt": false
+        }
+      },
+      "audit": {
+        "code": "ed1098649fc6",
+        "scan": "TECH",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.04,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-08T21:01:40.659859+00:00",
+        "book": {
+          "asks": [
+            [
+              0.53,
+              50.0
+            ],
+            [
+              0.54,
+              137.0
+            ],
+            [
+              0.55,
+              591.91
+            ],
+            [
+              0.56,
+              523.27
+            ],
+            [
+              0.57,
+              514.0
+            ]
+          ],
+          "bids": [
+            [
+              0.52,
+              45.39
+            ],
+            [
+              0.5,
+              31.0
+            ],
+            [
+              0.49,
+              60.93
+            ],
+            [
+              0.48,
+              100.0
+            ],
+            [
+              0.47,
+              111.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796763693222",
+          "hash": "110585043bec7c2933a05ad1b42c0fc5b45f8091"
+        }
+      },
+      "opened": "2026-12-08T21:01:40.659919+00:00",
+      "ends": "2026-12-10T00:00:04.143810+00:00"
     }
   ]
 }
