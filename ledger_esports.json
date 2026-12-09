@@ -1,5 +1,5 @@
 {
-  "cash": 46.472129153841074,
+  "cash": 45.44662915384107,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -10084,6 +10084,131 @@
       "stops": {},
       "closed": "2026-12-09T01:46:16.373242+00:00",
       "pnl": 0.18247619047619046
+    },
+    {
+      "asset": "484963115364115156812764866308879410205820207004474667087302150423545118720",
+      "condition": "0x01127ab9b4227a667d55d4232192b4477c000000000000000000000000000000",
+      "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
+      "outcome": "Natus Vincere",
+      "event": "dota2-navi-ts8-2026-12-09",
+      "price": 0.49,
+      "shares": 2.0408163265306123,
+      "stake": 1.0,
+      "fee": 0.025500000000000002,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "sange772"
+      ],
+      "holders": {
+        "0xde6ac29d109206b9cec30e930115e912028b80dc": {
+          "name": "sange772",
+          "size": 7384.3442,
+          "entry": 0.4062,
+          "win_rate": 0.5921052631578947,
+          "roi": 0.15320357121229694,
+          "n": 76,
+          "alt": false
+        }
+      },
+      "flow": {
+        "usd": 331948.82,
+        "trades": 1394,
+        "wallets": 481,
+        "ours_share": 0.3985,
+        "side_share": 0.6015,
+        "ours_is_bigger": false,
+        "top_wallet_share": 0.0935,
+        "top_wallet_usd": 31026.8,
+        "price_move": 0.09,
+        "window_h": 6,
+        "reached_back_h": 3.85,
+        "truncated": false,
+        "flags": []
+      },
+      "audit": {
+        "code": "8937c8a38a30",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-09T19:46:19.600551+00:00",
+        "book": {
+          "asks": [
+            [
+              0.49,
+              797.93
+            ],
+            [
+              0.5,
+              2775.31
+            ],
+            [
+              0.51,
+              18846.49
+            ],
+            [
+              0.52,
+              1622.61
+            ],
+            [
+              0.53,
+              1659.0
+            ]
+          ],
+          "bids": [
+            [
+              0.48,
+              4689.23
+            ],
+            [
+              0.47,
+              300.0
+            ],
+            [
+              0.46,
+              5.0
+            ],
+            [
+              0.45,
+              517.0
+            ],
+            [
+              0.44,
+              678.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796845579323",
+          "hash": "0b8b6ca59f35e1e1e88f809d67e9684b3786dd0c"
+        }
+      },
+      "opened": "2026-12-09T19:46:19.600618+00:00",
+      "ends": "2026-12-10T00:00:04.869138+00:00"
     }
   ],
   "auto": {
