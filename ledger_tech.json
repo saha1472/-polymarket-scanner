@@ -1,5 +1,5 @@
 {
-  "cash": 51.42663041023167,
+  "cash": 50.42173041023167,
   "bets": [
     {
       "asset": "26922035314154497018737638829774069315488348073215105242613348160492279741517",
@@ -1717,6 +1717,116 @@
           "pnl": -0.2733396226415095
         }
       }
+    },
+    {
+      "asset": "51314790676725329124171497432650406563336982078290602064153968659862665839513",
+      "condition": "0xb8097856d9dc7efd88ddf64e2c608110bccc8edd2111a536e81fd3b763b51eba",
+      "title": "Will Heated Rivalry rank in Google\u2019s Top 5 Most Searched TV Shows of 2026?",
+      "outcome": "No",
+      "event": "top-5-most-searched-tv-shows-on-google-2026",
+      "price": 0.51,
+      "shares": 1.9607843137254901,
+      "stake": 1.0,
+      "fee": 0.0049,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "troim"
+      ],
+      "holders": {
+        "0x4a2be7a7e6e3b41dc2de00706b4c09660ca9af20": {
+          "name": "troim",
+          "size": 221.36,
+          "entry": 0.5199,
+          "win_rate": 0.5952380952380952,
+          "roi": 0.2964552628344095,
+          "n": 42,
+          "alt": false
+        }
+      },
+      "audit": {
+        "code": "ce328d64c044",
+        "scan": "TECH",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.04,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-09T00:01:31.281738+00:00",
+        "book": {
+          "asks": [
+            [
+              0.51,
+              42.0
+            ],
+            [
+              0.52,
+              20.0
+            ],
+            [
+              0.79,
+              25.0
+            ],
+            [
+              0.87,
+              208.0
+            ],
+            [
+              0.88,
+              416.66
+            ]
+          ],
+          "bids": [
+            [
+              0.42,
+              182.04
+            ],
+            [
+              0.15,
+              43.07
+            ],
+            [
+              0.14,
+              5.0
+            ],
+            [
+              0.12,
+              1000.0
+            ],
+            [
+              0.11,
+              250.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796774480450",
+          "hash": "dac6a1b67cd52d0e06cf92c965b53b5ccd2112de"
+        }
+      },
+      "opened": "2026-12-09T00:01:31.281787+00:00",
+      "ends": "2026-12-10T00:00:02.627276+00:00"
     }
   ]
 }
