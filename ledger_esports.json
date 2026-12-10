@@ -1,5 +1,5 @@
 {
-  "cash": 47.48744548037168,
+  "cash": 46.481945480371685,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -10212,6 +10212,131 @@
       "stops": {},
       "closed": "2026-12-10T00:46:12.423930+00:00",
       "pnl": 1.0153163265306122
+    },
+    {
+      "asset": "698271488164728292578995597071360001742201096824505205924526729554487672833",
+      "condition": "0x018b3528fcccf9f4b3832b6810c362f914000000000000000000000000000000",
+      "title": "Dota 2: Red John vs Kalmychata (BO3) - EPL Masters Play-In Group B",
+      "outcome": "Kalmychata",
+      "event": "dota2-redjoh-kalmy-2026-12-10",
+      "price": 0.89,
+      "shares": 1.1235955056179776,
+      "stake": 1.0,
+      "fee": 0.0055,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "bloodmaster"
+      ],
+      "holders": {
+        "0x58f8f1138be2192696378629fc9aa23c7910dc70": {
+          "name": "bloodmaster",
+          "size": 251.19,
+          "entry": 0.83,
+          "win_rate": 0.7373737373737373,
+          "roi": 0.13492515724381965,
+          "n": 99,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 649.88,
+        "trades": 14,
+        "wallets": 7,
+        "ours_share": 0.8393,
+        "side_share": 0.8393,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.7445,
+        "top_wallet_usd": 483.82,
+        "price_move": 0.0309,
+        "window_h": 6,
+        "reached_back_h": 3.83,
+        "truncated": false,
+        "flags": []
+      },
+      "audit": {
+        "code": "d53b6bde45df",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-10T17:01:46.346450+00:00",
+        "book": {
+          "asks": [
+            [
+              0.89,
+              10.0
+            ],
+            [
+              0.9,
+              110.26
+            ],
+            [
+              0.91,
+              158.0
+            ],
+            [
+              0.92,
+              264.2
+            ],
+            [
+              0.93,
+              744.47
+            ]
+          ],
+          "bids": [
+            [
+              0.87,
+              13.0
+            ],
+            [
+              0.86,
+              5.0
+            ],
+            [
+              0.85,
+              97.0
+            ],
+            [
+              0.84,
+              107.53
+            ],
+            [
+              0.83,
+              2418.87
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796922104359",
+          "hash": "3dea67ada0b55f856d807f232dfc55d855c53dbf"
+        }
+      },
+      "opened": "2026-12-10T17:01:46.346517+00:00",
+      "ends": "2026-12-11T00:00:05.985573+00:00"
     }
   ],
   "auto": {
