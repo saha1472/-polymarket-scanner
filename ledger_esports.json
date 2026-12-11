@@ -1,5 +1,5 @@
 {
-  "cash": 46.58704098598966,
+  "cash": 45.56804098598966,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -10468,6 +10468,133 @@
       "stops": {},
       "closed": "2026-12-10T23:46:02.763282+00:00",
       "pnl": -1.0185
+    },
+    {
+      "asset": "806510320716939587452382037684217359736246321979790066990701343467536121857",
+      "condition": "0x01c877fa6c05ac6e9654d30e2c48051302000000000000000000000000000000",
+      "title": "Dota 2: Natus Vincere vs DO KONCA - Game 1 Winner",
+      "outcome": "DO KONCA",
+      "event": "dota2-navi-konca-2026-12-11",
+      "price": 0.62,
+      "shares": 1.6129032258064517,
+      "stake": 1.0,
+      "fee": 0.019000000000000003,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "bloodmaster"
+      ],
+      "holders": {
+        "0x58f8f1138be2192696378629fc9aa23c7910dc70": {
+          "name": "bloodmaster",
+          "size": 12509.992,
+          "entry": 0.8,
+          "win_rate": 0.7160493827160493,
+          "roi": 0.11752118655471337,
+          "n": 81,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 549573.02,
+        "trades": 1778,
+        "wallets": 581,
+        "ours_share": 0.3511,
+        "side_share": 0.6489,
+        "ours_is_bigger": false,
+        "top_wallet_share": 0.1118,
+        "top_wallet_usd": 61447.65,
+        "price_move": 0.2735,
+        "window_h": 6,
+        "reached_back_h": 3.27,
+        "truncated": false,
+        "flags": [
+          "fast_move"
+        ]
+      },
+      "audit": {
+        "code": "87007c7969d4",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-11T19:31:23.364902+00:00",
+        "book": {
+          "asks": [
+            [
+              0.62,
+              225.28
+            ],
+            [
+              0.63,
+              553.06
+            ],
+            [
+              0.64,
+              711.0
+            ],
+            [
+              0.65,
+              454.0
+            ],
+            [
+              0.66,
+              329.0
+            ]
+          ],
+          "bids": [
+            [
+              0.58,
+              921.39
+            ],
+            [
+              0.57,
+              150.0
+            ],
+            [
+              0.56,
+              3652.35
+            ],
+            [
+              0.55,
+              2179.99
+            ],
+            [
+              0.54,
+              738.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797017483139",
+          "hash": "a1578dedac773922d071f4dd9742a69b7f0e009d"
+        }
+      },
+      "opened": "2026-12-11T19:31:23.365014+00:00",
+      "ends": "2026-12-12T00:00:04.224452+00:00"
     }
   ],
   "auto": {
