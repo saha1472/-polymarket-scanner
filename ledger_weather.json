@@ -1,5 +1,5 @@
 {
-  "cash": 56.821285290261955,
+  "cash": 55.819785290261954,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -12860,6 +12860,116 @@
       "opened": "2026-12-10T22:02:26.193350+00:00",
       "ends": "2026-12-12T00:00:14.367476+00:00",
       "stops": {}
+    },
+    {
+      "asset": "1345367403654123680850400238250915516785121097145695493551760173860567122945",
+      "condition": "0x02f973727c55aeed618e106be25e3651ac000b00000000000000000000000400",
+      "title": "Will the lowest temperature in Shanghai be 8\u00b0C on December 12?",
+      "outcome": "No",
+      "event": "lowest-temperature-in-shanghai-on-december-12-2026",
+      "price": 0.85,
+      "shares": 1.1764705882352942,
+      "stake": 1.0,
+      "fee": 0.0015000000000000002,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "METARNostradamus"
+      ],
+      "holders": {
+        "0x6cd2a3a01603eb9b0b18d2d17a330f7521508eaa": {
+          "name": "METARNostradamus",
+          "size": 98.1085,
+          "entry": 0.7644,
+          "win_rate": 0.68,
+          "roi": 0.10031019390500619,
+          "n": 650,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "94bf7793eb44",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-11T09:32:56.306677+00:00",
+        "book": {
+          "asks": [
+            [
+              0.85,
+              25.0
+            ],
+            [
+              0.86,
+              120.0
+            ],
+            [
+              0.87,
+              5.0
+            ],
+            [
+              0.88,
+              25.0
+            ],
+            [
+              0.92,
+              148.0
+            ]
+          ],
+          "bids": [
+            [
+              0.79,
+              45.0
+            ],
+            [
+              0.78,
+              25.0
+            ],
+            [
+              0.77,
+              10.12
+            ],
+            [
+              0.76,
+              5.0
+            ],
+            [
+              0.74,
+              20.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1796981552392",
+          "hash": "35754c5aab742c82281e59012c6b404c299a1c8e"
+        }
+      },
+      "opened": "2026-12-11T09:32:56.306745+00:00",
+      "ends": "2026-12-12T00:00:09.755875+00:00"
     }
   ],
   "paused": false,
