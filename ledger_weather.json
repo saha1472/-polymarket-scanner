@@ -1,5 +1,5 @@
 {
-  "cash": 55.96501057761828,
+  "cash": 53.96011057761828,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -13100,6 +13100,226 @@
       "opened": "2026-12-12T06:16:44.284955+00:00",
       "ends": "2026-12-13T00:00:10.151518+00:00",
       "stops": {}
+    },
+    {
+      "asset": "1001294387700365023281186343486749718034162383084523070745382226204435678721",
+      "condition": "0x0236b66903db9ee132458b3fd7ed9d15f4000b00000000000000000000000600",
+      "title": "Will the highest temperature in Dallas be between 56-57\u00b0F on December 13?",
+      "outcome": "No",
+      "event": "highest-temperature-in-dallas-on-december-13-2026",
+      "price": 0.9,
+      "shares": 1.1111111111111112,
+      "stake": 1.0,
+      "fee": 0.0009999999999999998,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "Weather-Guru"
+      ],
+      "holders": {
+        "0xb6fbce093cdd139858c44148a6598d8ec028c038": {
+          "name": "Weather-Guru",
+          "size": 300.0,
+          "entry": 0.8671,
+          "win_rate": 0.6111111111111112,
+          "roi": 0.13942823801921503,
+          "n": 36,
+          "alt": false
+        }
+      },
+      "audit": {
+        "code": "1d108c1a8468",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-12T16:54:10.019268+00:00",
+        "book": {
+          "asks": [
+            [
+              0.9,
+              26.95
+            ],
+            [
+              0.91,
+              31.98
+            ],
+            [
+              0.92,
+              53.75
+            ],
+            [
+              0.93,
+              140.92
+            ],
+            [
+              0.94,
+              60.87
+            ]
+          ],
+          "bids": [
+            [
+              0.86,
+              67.99
+            ],
+            [
+              0.85,
+              75.53
+            ],
+            [
+              0.84,
+              12.86
+            ],
+            [
+              0.83,
+              22.77
+            ],
+            [
+              0.82,
+              27.14
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797094449612",
+          "hash": "ff0a75b21fe2ef7c83ec2bf71037ccb740d347e7"
+        }
+      },
+      "opened": "2026-12-12T16:54:10.019356+00:00",
+      "ends": "2026-12-13T00:00:55.449682+00:00"
+    },
+    {
+      "asset": "986093726501957172555193154222454726845814614624677976288629068196778870017",
+      "condition": "0x022e1bf927ab0691aba71e2e2391cfb053000b00000000000000000000000500",
+      "title": "Will the highest temperature in Jeddah be 32\u00b0C on December 13?",
+      "outcome": "No",
+      "event": "highest-temperature-in-jeddah-on-december-13-2026",
+      "price": 0.61,
+      "shares": 1.639344262295082,
+      "stake": 1.0,
+      "fee": 0.0039000000000000003,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "Weather-Guru"
+      ],
+      "holders": {
+        "0xb6fbce093cdd139858c44148a6598d8ec028c038": {
+          "name": "Weather-Guru",
+          "size": 205.0,
+          "entry": 0.5817,
+          "win_rate": 0.6111111111111112,
+          "roi": 0.13942823801921503,
+          "n": 36,
+          "alt": false
+        }
+      },
+      "audit": {
+        "code": "1d108c1a8468",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-12T16:54:10.551246+00:00",
+        "book": {
+          "asks": [
+            [
+              0.61,
+              53.72
+            ],
+            [
+              0.62,
+              5.0
+            ],
+            [
+              0.68,
+              5.0
+            ],
+            [
+              0.7,
+              10.0
+            ],
+            [
+              0.71,
+              5.09
+            ]
+          ],
+          "bids": [
+            [
+              0.56,
+              134.09
+            ],
+            [
+              0.54,
+              55.0
+            ],
+            [
+              0.53,
+              36.56
+            ],
+            [
+              0.52,
+              80.0
+            ],
+            [
+              0.51,
+              40.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797094431772",
+          "hash": "90ea65ecd3198ba170c53057b463dcdd22e4ba9d"
+        }
+      },
+      "opened": "2026-12-12T16:54:10.551327+00:00",
+      "ends": "2026-12-13T00:00:55.981573+00:00"
     }
   ],
   "paused": false,
