@@ -1,5 +1,5 @@
 {
-  "cash": 50.42173041023167,
+  "cash": 49.418430410231664,
   "bets": [
     {
       "asset": "26922035314154497018737638829774069315488348073215105242613348160492279741517",
@@ -1858,6 +1858,116 @@
       },
       "closed": "2026-12-09T11:01:26.684095+00:00",
       "pnl": -1.0049
+    },
+    {
+      "asset": "648982395895752698553115610993414459223706765555267658619094241464773771264",
+      "condition": "0x016f4f9ef2089bb1f0e1b5d3d56c4d89dd000000000000000000000000000000",
+      "title": "Will Dario Amodei say \"Jensen\" or \"Huang\" or \"NVIDIA\" during \"60 Minutes\" extended interview?",
+      "outcome": "Yes",
+      "event": "what-will-dario-amodei-say-during-60-minutes-extended-interview",
+      "price": 0.67,
+      "shares": 1.4925373134328357,
+      "stake": 1.0,
+      "fee": 0.0032999999999999995,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "Olcan"
+      ],
+      "holders": {
+        "0x355e5ae20cc1a3a2164f818e4bac8d22dd72a038": {
+          "name": "Olcan",
+          "size": 149.9942,
+          "entry": 0.6186,
+          "win_rate": 0.62,
+          "roi": 0.2962783515483119,
+          "n": 50,
+          "alt": false
+        }
+      },
+      "audit": {
+        "code": "27d3e0b7f737",
+        "scan": "TECH",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.04,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-12T12:02:09.088864+00:00",
+        "book": {
+          "asks": [
+            [
+              0.67,
+              141.0
+            ],
+            [
+              0.68,
+              24.23
+            ],
+            [
+              0.69,
+              50.0
+            ],
+            [
+              0.7,
+              15.47
+            ],
+            [
+              0.75,
+              32.37
+            ]
+          ],
+          "bids": [
+            [
+              0.6,
+              20.0
+            ],
+            [
+              0.58,
+              33.09
+            ],
+            [
+              0.56,
+              100.0
+            ],
+            [
+              0.55,
+              70.0
+            ],
+            [
+              0.13,
+              5.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797076878087",
+          "hash": "cf2fab9b5d7f56560c5b2a14c3e3c30295951532"
+        }
+      },
+      "opened": "2026-12-12T12:02:09.088906+00:00",
+      "ends": "2026-12-14T00:00:05.169627+00:00"
     }
   ]
 }
