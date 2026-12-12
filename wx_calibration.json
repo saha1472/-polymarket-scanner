@@ -1,19 +1,19 @@
 {
  "version": 1,
- "fitted_on": "2026-12-11",
- "code": "720e99a1769f",
- "events": 3251,
+ "fitted_on": "2026-12-12",
+ "code": "623fc93a3970",
+ "events": 3328,
  "groups": {
   "highest@10": {
-   "rows": 20878,
-   "train_rows": 18249,
-   "train_days": 35,
-   "test_two_sided_rows": 1150,
+   "rows": 21406,
+   "train_rows": 18777,
+   "train_days": 36,
+   "test_two_sided_rows": 1153,
    "test_events": 239,
    "test_days": 5,
-   "ll_market": 0.2633134390333827,
-   "ll_model": 0.5342941887140634,
-   "ll_blend": 0.2656685554323971,
+   "ll_market": 0.26293332300517447,
+   "ll_model": 0.5248328371407566,
+   "ll_blend": 0.26400377810560793,
    "bets": {
     "n": 0,
     "events": 0,
@@ -32,36 +32,36 @@
     1.0
    ],
    "weights_train": [
-    0.1165,
-    -0.0127,
-    1.191
+    0.1047,
+    -0.0169,
+    1.1862
    ],
    "streak": 0,
    "base_streak": 0,
    "trusted": false,
-   "evaluated_on": "2026-12-11"
+   "evaluated_on": "2026-12-12"
   },
   "highest@15": {
-   "rows": 21065,
-   "train_rows": 18436,
-   "train_days": 35,
-   "test_two_sided_rows": 520,
+   "rows": 21593,
+   "train_rows": 18964,
+   "train_days": 36,
+   "test_two_sided_rows": 527,
    "test_events": 220,
    "test_days": 5,
-   "ll_market": 0.06693724632878972,
-   "ll_model": 0.11967821924855176,
-   "ll_blend": 0.05903436154200855,
+   "ll_market": 0.06325677771464748,
+   "ll_model": 0.11872877182018927,
+   "ll_blend": 0.053445171365027536,
    "bets": {
-    "n": 1,
-    "events": 1,
-    "pnl": 0.3564,
-    "roi": 0.3564,
-    "se": 0.0
+    "n": 2,
+    "events": 2,
+    "pnl": 0.6117,
+    "roi": 0.3058,
+    "se": 0.0357
    },
    "ok": false,
    "reasons": [
     "blend does not beat the market by 0.01 on real two-sided books",
-    "only 1 events with a qualifying buy (need 30)"
+    "only 2 events with a qualifying buy (need 30)"
    ],
    "weights": [
     0.0,
@@ -69,36 +69,36 @@
     1.0
    ],
    "weights_train": [
-    0.0863,
-    0.0901,
-    1.2546
+    0.0955,
+    0.0923,
+    1.2609
    ],
    "streak": 0,
    "base_streak": 0,
    "trusted": false,
-   "evaluated_on": "2026-12-11"
+   "evaluated_on": "2026-12-12"
   },
   "lowest@8": {
-   "rows": 14696,
-   "train_rows": 13101,
-   "train_days": 35,
-   "test_two_sided_rows": 111,
+   "rows": 15015,
+   "train_rows": 13420,
+   "train_days": 36,
+   "test_two_sided_rows": 105,
    "test_events": 47,
    "test_days": 5,
-   "ll_market": 0.09933274476984671,
-   "ll_model": 0.10542222990564434,
-   "ll_blend": 0.0801387400888609,
+   "ll_market": 0.10507158259777352,
+   "ll_model": 0.10976255127497318,
+   "ll_blend": 0.08275585349703944,
    "bets": {
-    "n": 3,
-    "events": 3,
-    "pnl": -1.6449,
-    "roi": -0.5483,
-    "se": 0.3927
+    "n": 2,
+    "events": 2,
+    "pnl": -2.0585,
+    "roi": -1.0292,
+    "se": 0.008
    },
    "ok": false,
    "reasons": [
     "not enough two-sided test events/days",
-    "only 3 events with a qualifying buy (need 30)"
+    "only 2 events with a qualifying buy (need 30)"
    ],
    "weights": [
     0.0,
@@ -106,14 +106,14 @@
     1.0
    ],
    "weights_train": [
-    0.6868,
-    0.5759,
-    0.9007
+    0.6943,
+    0.5825,
+    0.8979
    ],
    "streak": 0,
    "base_streak": 0,
    "trusted": false,
-   "evaluated_on": "2026-12-11"
+   "evaluated_on": "2026-12-12"
   }
  },
  "backlog": false,
