@@ -1,5 +1,5 @@
 {
- "cash": 49.186088694062796,
+ "cash": 48.18578869406279,
  "bets": [
   {
    "strategy": "DEAD",
@@ -178,6 +178,83 @@
    "opened": "2026-11-07T15:16:33.318887+00:00",
    "pnl": -1.0015,
    "closed": "2026-11-14T16:01:38.278977+00:00"
+  },
+  {
+   "strategy": "DEAD",
+   "asset": "1184728237954862389655497772618751437617646614916948056201001498226519442945",
+   "condition": "0x029e884cabd0a5e0e2b59f483720862c04000b00000000000000000000000600",
+   "event": "lowest-temperature-in-shanghai-on-december-14-2026",
+   "title": "Will the lowest temperature in Shanghai be 8\u00b0C on December 14?",
+   "outcome": "NO",
+   "bucket": "8\u00b0C",
+   "price": 0.9699999999999999,
+   "worst_price": 0.97,
+   "shares": 1.0309278350515465,
+   "stake": 1.0,
+   "fee": 0.0003000000000000003,
+   "profit_if_win": 0.030627835051546502,
+   "fee_rate": 0.01,
+   "fee_src": "market",
+   "reason": "observed low so far 7\u00b0C (2 readings)",
+   "audit": {
+    "code": "a426a5c9fd00",
+    "scan": "WX-DEAD",
+    "settings": {
+     "bet_size": 1.0,
+     "fee_rate": 0.05,
+     "margin": 1,
+     "max_price": 0.985,
+     "min_return": 0.01,
+     "per_event": 3,
+     "confirm": 2,
+     "max_obs_age_h": 3
+    },
+    "time": "2026-12-14T07:46:12.037956+00:00",
+    "book": {
+     "asks": [
+      [
+       0.97,
+       20.0
+      ],
+      [
+       0.998,
+       25.17
+      ],
+      [
+       0.999,
+       110.0
+      ]
+     ],
+     "bids": [
+      [
+       0.3,
+       5.0
+      ],
+      [
+       0.09,
+       5.0
+      ],
+      [
+       0.08,
+       10.0
+      ],
+      [
+       0.03,
+       6.0
+      ],
+      [
+       0.01,
+       19.99
+      ]
+     ],
+     "min_order_size": "5",
+     "tick_size": "0.001",
+     "timestamp": "1797228987266",
+     "hash": "1c9c80caa168c274ece553a99ec7d70b048380f2"
+    }
+   },
+   "status": "open",
+   "opened": "2026-12-14T07:46:12.037999+00:00"
   }
  ]
 }
