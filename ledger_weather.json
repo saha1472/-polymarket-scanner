@@ -1,5 +1,5 @@
 {
-  "cash": 58.492363359183145,
+  "cash": 58.60067447029426,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -13131,7 +13131,7 @@
       "order": "market",
       "fee_rate": 0.01,
       "fee_src": "market",
-      "status": "open",
+      "status": "won",
       "traders": [
         "Weather-Guru"
       ],
@@ -13227,7 +13227,9 @@
       },
       "opened": "2026-12-12T16:54:10.019356+00:00",
       "ends": "2026-12-13T00:00:55.449682+00:00",
-      "stops": {}
+      "stops": {},
+      "closed": "2026-12-14T07:31:28.096718+00:00",
+      "pnl": 0.11011111111111116
     },
     {
       "asset": "986093726501957172555193154222454726845814614624677976288629068196778870017",
@@ -13571,6 +13573,116 @@
       "opened": "2026-12-13T21:33:02.173987+00:00",
       "ends": "2026-12-14T00:00:20.690549+00:00",
       "stops": {}
+    },
+    {
+      "asset": "1347635222177547148179003610179683868384586415924734093557593572933562795265",
+      "condition": "0x02fabc088cc24b0022fda1fdcccf82e04b000b00000000000000000000000500",
+      "title": "Will the highest temperature in Chongqing be 7\u00b0C on December 15?",
+      "outcome": "No",
+      "event": "highest-temperature-in-chongqing-on-december-15-2026",
+      "price": 0.72,
+      "shares": 1.3888888888888888,
+      "stake": 1.0,
+      "fee": 0.0028,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "Weather-Guru"
+      ],
+      "holders": {
+        "0xb6fbce093cdd139858c44148a6598d8ec028c038": {
+          "name": "Weather-Guru",
+          "size": 173.0,
+          "entry": 0.678,
+          "win_rate": 0.5811965811965812,
+          "roi": 0.14154987828773807,
+          "n": 117,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "3c70b6edccca",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-14T07:32:34.559397+00:00",
+        "book": {
+          "asks": [
+            [
+              0.72,
+              70.81
+            ],
+            [
+              0.74,
+              5.0
+            ],
+            [
+              0.79,
+              25.09
+            ],
+            [
+              0.81,
+              64.0
+            ],
+            [
+              0.82,
+              42.0
+            ]
+          ],
+          "bids": [
+            [
+              0.69,
+              40.0
+            ],
+            [
+              0.68,
+              40.0
+            ],
+            [
+              0.63,
+              24.0
+            ],
+            [
+              0.62,
+              5.0
+            ],
+            [
+              0.57,
+              25.62
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797232159000",
+          "hash": "db657ee73664007231919b5d011b852a17caffc7"
+        }
+      },
+      "opened": "2026-12-14T07:32:34.559478+00:00",
+      "ends": "2026-12-15T00:00:13.817910+00:00"
     }
   ],
   "paused": false,
