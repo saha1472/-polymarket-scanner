@@ -1,5 +1,5 @@
 {
- "cash": 48.18578869406279,
+ "cash": 47.18557869406279,
  "bets": [
   {
    "strategy": "DEAD",
@@ -255,6 +255,91 @@
    },
    "status": "open",
    "opened": "2026-12-14T07:46:12.037999+00:00"
+  },
+  {
+   "strategy": "DEAD",
+   "asset": "1187568086107428293029435809138763534234099814850245498978212722259271876865",
+   "condition": "0x02a023c47e55dc36c6e6219f4042cab006000b00000000000000000000000100",
+   "event": "highest-temperature-in-houston-on-december-14-2026",
+   "title": "Will the highest temperature in Houston be between 50-51\u00b0F on December 14?",
+   "outcome": "NO",
+   "bucket": "50-51\u00b0F",
+   "price": 0.9790000000000001,
+   "worst_price": 0.979,
+   "shares": 1.0214504596527068,
+   "stake": 1.0,
+   "fee": 0.0002100000000000002,
+   "profit_if_win": 0.021240459652706753,
+   "fee_rate": 0.01,
+   "fee_src": "market",
+   "reason": "observed high so far 52\u00b0F (2 readings)",
+   "audit": {
+    "code": "70977ea6cd58",
+    "scan": "WX-DEAD",
+    "settings": {
+     "bet_size": 1.0,
+     "fee_rate": 0.05,
+     "margin": 1,
+     "max_price": 0.985,
+     "min_return": 0.01,
+     "per_event": 3,
+     "confirm": 2,
+     "max_obs_age_h": 3
+    },
+    "time": "2026-12-14T08:01:26.920227+00:00",
+    "book": {
+     "asks": [
+      [
+       0.979,
+       12.79
+      ],
+      [
+       0.98,
+       18.79
+      ],
+      [
+       0.982,
+       17.0
+      ],
+      [
+       0.985,
+       6.0
+      ],
+      [
+       0.99,
+       105.26
+      ]
+     ],
+     "bids": [
+      [
+       0.961,
+       23.4
+      ],
+      [
+       0.96,
+       7.8
+      ],
+      [
+       0.93,
+       20.0
+      ],
+      [
+       0.906,
+       12.0
+      ],
+      [
+       0.886,
+       14.0
+      ]
+     ],
+     "min_order_size": "5",
+     "tick_size": "0.001",
+     "timestamp": "1797235218821",
+     "hash": "71f4f9aa50278c0b3e4e3e5cf7916ee6a61a90f7"
+    }
+   },
+   "status": "open",
+   "opened": "2026-12-14T08:01:26.920275+00:00"
   }
  ]
 }
