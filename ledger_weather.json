@@ -1,5 +1,5 @@
 {
-  "cash": 59.970537483992885,
+  "cash": 57.96403748399289,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -13692,6 +13692,226 @@
           "pnl": -0.25625
         }
       }
+    },
+    {
+      "asset": "1199906892917104065523382497847722415605002980683680482602931594381995541504",
+      "condition": "0x02a71f8c464c6b280d501854597cf0ddc9000b00000000000000000000000400",
+      "title": "Will the lowest temperature in New York City be between 40-41\u00b0F on December 16?",
+      "outcome": "Yes",
+      "event": "lowest-temperature-in-nyc-on-december-16-2026",
+      "price": 0.45,
+      "shares": 2.2222222222222223,
+      "stake": 1.0,
+      "fee": 0.0055000000000000005,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "METARNostradamus"
+      ],
+      "holders": {
+        "0x6cd2a3a01603eb9b0b18d2d17a330f7521508eaa": {
+          "name": "METARNostradamus",
+          "size": 122.2738,
+          "entry": 0.4089,
+          "win_rate": 0.7115384615384616,
+          "roi": 0.16969723928445443,
+          "n": 624,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "87f8b7f94e69",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-15T11:32:05.325385+00:00",
+        "book": {
+          "asks": [
+            [
+              0.45,
+              5.0
+            ],
+            [
+              0.46,
+              125.0
+            ],
+            [
+              0.47,
+              40.0
+            ],
+            [
+              0.48,
+              50.26
+            ],
+            [
+              0.49,
+              29.03
+            ]
+          ],
+          "bids": [
+            [
+              0.4,
+              37.0
+            ],
+            [
+              0.39,
+              40.0
+            ],
+            [
+              0.36,
+              5.0
+            ],
+            [
+              0.3,
+              5.0
+            ],
+            [
+              0.23,
+              5.09
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797334323497",
+          "hash": "520d139d7001f983adbd26d26d06600e1f8d0d6d"
+        }
+      },
+      "opened": "2026-12-15T11:32:05.325434+00:00",
+      "ends": "2026-12-16T00:00:10.407906+00:00"
+    },
+    {
+      "asset": "990260026337210797779737231591196183556125518578435740986332182983556990721",
+      "condition": "0x023077a1ce00bbef8ef1fbd5ad154a801b000b00000000000000000000000700",
+      "title": "Will the lowest temperature in Paris be 8\u00b0C on December 16?",
+      "outcome": "No",
+      "event": "lowest-temperature-in-paris-on-december-16-2026",
+      "price": 0.9,
+      "shares": 1.1111111111111112,
+      "stake": 1.0,
+      "fee": 0.0009999999999999998,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "METARNostradamus"
+      ],
+      "holders": {
+        "0x6cd2a3a01603eb9b0b18d2d17a330f7521508eaa": {
+          "name": "METARNostradamus",
+          "size": 61.3519,
+          "entry": 0.8149,
+          "win_rate": 0.7115384615384616,
+          "roi": 0.16969723928445443,
+          "n": 624,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "87f8b7f94e69",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-15T11:32:05.571363+00:00",
+        "book": {
+          "asks": [
+            [
+              0.9,
+              10.0
+            ],
+            [
+              0.91,
+              5.0
+            ],
+            [
+              0.92,
+              5.0
+            ],
+            [
+              0.93,
+              5.0
+            ],
+            [
+              0.94,
+              116.66
+            ]
+          ],
+          "bids": [
+            [
+              0.77,
+              25.0
+            ],
+            [
+              0.76,
+              5.0
+            ],
+            [
+              0.75,
+              5.0
+            ],
+            [
+              0.74,
+              25.0
+            ],
+            [
+              0.73,
+              5.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797334320644",
+          "hash": "faf42be37fcc74489400eaf149e03e3829a8494f"
+        }
+      },
+      "opened": "2026-12-15T11:32:05.571423+00:00",
+      "ends": "2026-12-16T00:00:10.653880+00:00"
     }
   ],
   "paused": false,
