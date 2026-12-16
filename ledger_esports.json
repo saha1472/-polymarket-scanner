@@ -1,5 +1,5 @@
 {
-  "cash": 46.64338083151442,
+  "cash": 45.61638083151442,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -10826,6 +10826,131 @@
       "pnl": -0.5375633802816902,
       "closed": "2026-12-11T23:31:28.253696+00:00",
       "hold_pnl": 0.3939507042253522
+    },
+    {
+      "asset": "627116912984563270653401469640920853412051931961591629670559973874249760769",
+      "condition": "0x0162ef831bc1b557be4dec7bd576b0f07b000000000000000000000000000000",
+      "title": "Counter-Strike: FC Famalic\u00e3o Esports vs SemperFi Esports (BO1) - Roman Imperium Cup Group B",
+      "outcome": "SemperFi Esports",
+      "event": "cs2-fcf-sfe-2026-12-16",
+      "price": 0.46,
+      "shares": 2.1739130434782608,
+      "stake": 1.0,
+      "fee": 0.027000000000000003,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "Wyking"
+      ],
+      "holders": {
+        "0xc3f8c1d0d76592e8eb5eef544a371786f9ee60d6": {
+          "name": "Wyking",
+          "size": 6059.9999,
+          "entry": 0.51,
+          "win_rate": 0.6394557823129252,
+          "roi": 0.2951615601216585,
+          "n": 147,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 15445.22,
+        "trades": 140,
+        "wallets": 67,
+        "ours_share": 0.4809,
+        "side_share": 0.5191,
+        "ours_is_bigger": false,
+        "top_wallet_share": 0.3722,
+        "top_wallet_usd": 5748.01,
+        "price_move": -0.0605,
+        "window_h": 6,
+        "reached_back_h": 5.93,
+        "truncated": false,
+        "flags": []
+      },
+      "audit": {
+        "code": "2665f76e6850",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-16T17:31:28.912713+00:00",
+        "book": {
+          "asks": [
+            [
+              0.46,
+              757.41
+            ],
+            [
+              0.49,
+              612.87
+            ],
+            [
+              0.5,
+              362.0
+            ],
+            [
+              0.51,
+              956.0
+            ],
+            [
+              0.52,
+              569.47
+            ]
+          ],
+          "bids": [
+            [
+              0.44,
+              60.0
+            ],
+            [
+              0.43,
+              56.79
+            ],
+            [
+              0.42,
+              271.0
+            ],
+            [
+              0.41,
+              221.0
+            ],
+            [
+              0.4,
+              315.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797442284533",
+          "hash": "42fae47cc592c4866626b9780669ee1454cded95"
+        }
+      },
+      "opened": "2026-12-16T17:31:28.912793+00:00",
+      "ends": "2026-12-17T00:00:07.202040+00:00"
     }
   ],
   "auto": {
