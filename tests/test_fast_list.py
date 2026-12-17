@@ -97,11 +97,19 @@ class Lists(InTempDir):
         self.write({"lists": {"bar": "0xab", "shrunk": [1, "0xEF"]}})
         self.assertEqual(signals.fast_lists("fast.json"), {"shrunk": {"0xef"}})
 
-    def test_the_real_frozen_file_is_well_formed(self):
-        lists = signals.fast_lists(os.path.join(ROOT, "esports_fast_wallets.json"))
-        self.assertEqual(set(lists), {"bar", "shrunk"})
-        self.assertTrue(all(len(v) > 50 for v in lists.values()))
-        self.assertTrue(all(w.startswith("0x") and len(w) == 42 and w == w.lower() for v in lists.values() for w in v))
+    def test_the_real_frozen_files_are_well_formed(self):
+        for scan, names in (("esports", {"bar", "shrunk"}), ("sports", {"shrunk"})):
+            lists = signals.fast_lists(os.path.join(ROOT, f"{scan}_fast_wallets.json"))
+            self.assertEqual(set(lists), names, scan)
+            self.assertTrue(all(len(v) > 50 for v in lists.values()), scan)
+            self.assertTrue(all(w.startswith("0x") and len(w) == 42 and w == w.lower()
+                                for v in lists.values() for w in v), scan)
+
+    def test_every_fast_scan_has_its_own_frozen_file(self):
+        self.assertEqual(signals.FAST_SCANS, {"ESPORTS", "SPORTS"})
+        self.assertEqual(signals.FAST_FILE, f"{signals.SCAN.lower()}_fast_wallets.json")   # SCAN depends on who imported first
+        for scan in signals.FAST_SCANS:
+            self.assertTrue(os.path.exists(os.path.join(ROOT, f"{scan.lower()}_fast_wallets.json")), scan)
 
 
 class Shadow(InTempDir):
@@ -154,11 +162,14 @@ class Shadow(InTempDir):
         cands = [cand(i, [BOTH]) for i in range(30)]
         self.assertEqual(self.run_(b, cands), 2 * signals.FAST_MAX_PER_RUN)
 
-    def test_only_in_the_esports_scan(self):
-        for scan in ("SPORTS", "WEATHER", "GENERAL"):
+    def test_only_in_the_fast_scans_and_named_after_the_scan(self):
+        for scan in ("WEATHER", "GENERAL", "TECH"):
             b = shadow.Book("s.json")
             self.assertEqual(self.run_(b, [cand(1, [BAR])], scan=scan), 0)
             self.assertEqual(b.bets, [])
+        b = shadow.Book("s.json")
+        self.assertEqual(self.run_(b, [cand(1, [BAR])], scan="SPORTS"), 1)
+        self.assertEqual(b.bets[0]["strategy"], "SPORTS_FAST_BAR")
 
     def test_no_lists_or_an_empty_list_means_no_work(self):
         def never(pool, **kw):
@@ -293,7 +304,6 @@ class Recording(InTempDir):
                                         "record_fast(book)", "book.save()")]
         self.assertEqual(order, sorted(order))
         self.assertIn("if SCAN in FAST_SCANS:", src)
-        self.assertEqual(signals.FAST_SCANS, {"ESPORTS"})
 
 
 if __name__ == "__main__":

@@ -766,13 +766,14 @@ def record_deep_pool(book, strict_candidates, ledger, board=None, score=None,
 
 # ---------- Fast list: shadow-only forward test of a wallet list from the wide wallet scan ----------
 
-# A FROZEN list of esports wallets found by scanning every wallet in the trade tape, not a leaderboard
-# (esports_fast_wallets.json, frozen 18 Dec 2026; rules and pass mark in FAST_LIST.md). They are
+# FROZEN lists of wallets found by scanning every wallet in the trade tape, not a leaderboard
+# (<scan>_fast_wallets.json, frozen 18 Dec 2026; rules and pass mark in FAST_LIST.md). They are
 # copied as shadow records only, at this bot's own speed, band and sizing, so that only time decides
-# whether the list earns. Each list is its own strategy name (ESPORTS_FAST_BAR / ESPORTS_FAST_SHRUNK),
-# so a signal on both lists is recorded for both and nothing shares a dedup key with the other pools.
-FAST_SCANS = {"ESPORTS"}
-FAST_FILE = "esports_fast_wallets.json"
+# whether a list earns. Each list is its own strategy name (e.g. ESPORTS_FAST_BAR / ESPORTS_FAST_SHRUNK),
+# so a signal on two lists is recorded for both and nothing shares a dedup key with the other pools.
+# The sports scan is paused for real bets; that does not stop shadow records.
+FAST_SCANS = {"ESPORTS", "SPORTS"}
+FAST_FILE = f"{SCAN.lower()}_fast_wallets.json"
 FAST_MAX_PER_RUN = 20      # per list
 
 
