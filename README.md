@@ -48,7 +48,7 @@ Nothing here is proven to make money. Most ideas tested so far lose or are withi
 | `python copy_quality.py` | Which copied traders made money for us, and does chasing their price hurt? |
 | `python clv_report.py` | Did the price move our way after we bought? |
 | `python wallet_score.py [ledger_weather.json]` | Early-stop test (bets opened from 19 Dec 2026 decide; earlier bets are history) and each copied wallet judged against the price it paid, shrunk toward the pool. No network |
-| `python shadow_report.py` (lines `ESPORTS_FAST_BAR` / `ESPORTS_FAST_SHRUNK`) | Does the frozen esports wallet list from the wide scan earn when copied forward? Shadow only, pass mark in `FAST_LIST.md` |
+| `python shadow_report.py` (lines `ESPORTS_FAST_BAR` / `ESPORTS_FAST_SHRUNK` / `SPORTS_FAST_SHRUNK`) | Do the frozen wallet lists from the wide scan earn when copied forward? Shadow only, pass mark in `FAST_LIST.md` |
 | `python verify_settlements.py` | Do the ledgers agree with Polymarket's official results? |
 | `python rewards_tracker.py --report` | The rewards tracker's record so far |
 | `python gpu_paper.py --report` | The GPU paper test so far, and its verdict once 14 days are in |
