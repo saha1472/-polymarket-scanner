@@ -764,6 +764,76 @@ def record_deep_pool(book, strict_candidates, ledger, board=None, score=None,
         return 0
 
 
+# ---------- Fast list: shadow-only forward test of a wallet list from the wide wallet scan ----------
+
+# A FROZEN list of esports wallets found by scanning every wallet in the trade tape, not a leaderboard
+# (esports_fast_wallets.json, frozen 18 Dec 2026; rules and pass mark in FAST_LIST.md). They are
+# copied as shadow records only, at this bot's own speed, band and sizing, so that only time decides
+# whether the list earns. Each list is its own strategy name (ESPORTS_FAST_BAR / ESPORTS_FAST_SHRUNK),
+# so a signal on both lists is recorded for both and nothing shares a dedup key with the other pools.
+FAST_SCANS = {"ESPORTS"}
+FAST_FILE = "esports_fast_wallets.json"
+FAST_MAX_PER_RUN = 20      # per list
+
+
+def fast_lists(path=None):
+    """{list name: set of lower-case wallets} from the frozen file; {} when it is missing or unreadable."""
+    data = read_json(path or FAST_FILE, {})
+    lists = data.get("lists") if isinstance(data, dict) else None
+    if not isinstance(lists, dict):
+        return {}
+    return {name: {w.lower() for w in ws if isinstance(w, str)}
+            for name, ws in lists.items() if isinstance(ws, list)}
+
+
+def shadow_fast(book, lists, find=None, size=None):
+    """Shadow-copy the frozen lists. Each list is searched and sized on its own, exactly like the real bot's
+    own pool (same band, $50 minimum, hours window, chase limit, fresh order book), so one list's wallets
+    can never cancel or reprice another list's signal. Recorded as "skipped" bets (reason "fast_list")
+    under one strategy per list, one per event and list. Signals the real ledger or another pool already
+    holds are recorded too: this is a separate test. Returns the number added."""
+    if SCAN not in FAST_SCANS:
+        return 0
+    before = book.added
+    for name, wallets in sorted(lists.items()):
+        if not wallets:
+            continue
+        strategy = f"{SCAN}_FAST_{name.upper()}"
+        pool = {w: {"name": f"{w[:6]}..{w[-4:]}"} for w in wallets}
+        sized = [s for s in pmap(size or size_bet, (find or find_candidates)(pool)) if s]
+        seen = {b.get("event") for b in book.bets if b["strategy"] == strategy and b.get("event")}
+        added = 0
+        for s in sized:
+            if added >= FAST_MAX_PER_RUN or (s.get("event") and s["event"] in seen):
+                continue
+            rec = book.add(strategy, "skipped", "fast_list", asset=s["asset"], condition=s["condition"],
+                           title=s["title"], event=s.get("event"), outcome=s["outcome"], price=s["price"],
+                           shares=s["shares"], stake=s["stake"], fee=s["fee"],
+                           extra={"traders": s["traders"], "fast": name})
+            if rec:
+                added += 1
+                if s.get("event"):
+                    seen.add(s["event"])
+    return book.added - before
+
+
+def record_fast(book, lists=None, **kw):
+    """shadow_fast that can never stop the bot: this is evidence, not money. Returns the number of records
+    the book gained, also when it failed part-way."""
+    before = book.added
+    try:
+        if lists is None:
+            lists = fast_lists()
+            if not any(lists.values()):
+                print(f"WARNING: fast list not read from {FAST_FILE} (missing or empty); the test is not running.")
+        return shadow_fast(book, lists, **kw)
+    except Exception as err:               # noqa: BLE001
+        import traceback
+        traceback.print_exc()
+        print(f"WARNING: fast-list shadow failed ({err!r}); real bets are unaffected.")
+        return book.added - before
+
+
 # ---------- Step 2: find what they agree on ----------
 
 def find_candidates(good, min_price=None, max_price=None, min_usd=None):
@@ -1301,12 +1371,14 @@ def main():
     if SCAN in DEEP_SCANS:
         deep_added = record_deep_pool(book, candidates, ledger)
         print(f"Deep pool: {deep_added} new record(s).")
-    alt = [s["name"] for s in scores.values() if s.get("alt")]
+    alt =[s["name"] for s in scores.values() if s.get("alt")]
     print(f"New bar (shadow only): {len(alt)} of {len(scores)} pass"
           + (f": {', '.join(alt)}" if alt else "."))
 
     msgs += open_paper_bets(ledger, signals, book, refresh=size_bet)
     save_ledger(ledger)
+    if SCAN in FAST_SCANS:          # last on purpose: slow shadow work must never delay the real paper bets
+        print(f"Fast list (shadow only): {record_fast(book)} new record(s).")
     book.save()
     print(f"Shadow: +{book.added} new record(s), {filled} limit fill(s), "
           f"{shadow_settled} settled, {len(book.resting())} limit bid(s) resting")

@@ -29,6 +29,7 @@ WIDE_LABELS = {"wide_low_roi": "wide pool: ROI under 10%",
 WIDE_ALL = "wide pool: all bands"
 CHEAP_LABEL = "cheap buckets 15-39c"
 DEEP_LABEL = "deep pool: ranks 51-200"
+FAST_LABEL = "fast list: wide wallet scan"
 # The new trader bar (shadow only, from 10 Nov): bets whose traders pass it,
 # real and shadow together, next to real bets whose traders don't.
 # What a higher per-event cap would have added. Every signal the real cap blocks is
@@ -115,6 +116,7 @@ def main():
                    UNFILLED if b["kind"] == "unfilled" else
                    CHEAP_LABEL if b["reason"] == "cheap_band" else
                    DEEP_LABEL if b["reason"] == "deep_pool" else
+                   FAST_LABEL if b["reason"] == "fast_list" else
                    WIDE_LABELS.get(b["reason"], f"skipped: {b['reason']}"))
             groups.setdefault(key, []).append(b)
         for key in sorted(groups):
