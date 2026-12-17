@@ -23,7 +23,7 @@ SCAN = read("scan.yml")
 SCAN_STEPS = steps(SCAN)
 LIMITED = ("Simulator self-tests", "Arbitrage scanner", "Smart-money signals (general + categories) + weather desk",
            "Weather ensemble shadow log", "Weather calibration (shadow)", "Politics consensus shadow", "Book watcher",
-           "Rewards tracker", "GPU paper test", "Daily heartbeat", "Scorecard", "Save ledgers",
+           "Rewards tracker", "GPU paper test", "Settlement paper log", "Daily heartbeat", "Scorecard", "Save ledgers",
            "Warn on Discord if anything failed")
 
 
@@ -74,7 +74,7 @@ class ScanLimits(unittest.TestCase):
 
     def test_shadow_steps_may_still_fail_without_failing_the_run(self):
         for name in ("Weather ensemble shadow log", "Weather calibration (shadow)", "Politics consensus shadow", "Book watcher",
-                     "Rewards tracker", "GPU paper test", "Scorecard"):
+                     "Rewards tracker", "GPU paper test", "Settlement paper log", "Scorecard"):
             self.assertIn("continue-on-error: true", SCAN_STEPS[name], name)
 
     def test_the_gpu_paper_files_are_saved_checked_for_clashes_and_kept(self):
@@ -87,6 +87,18 @@ class ScanLimits(unittest.TestCase):
         for name in ("gpu_paper_state.json", "gpu_paper_log_2026-11.jsonl"):
             self.assertRegex(name, clash)
         for name in ("gpu_paper.py", "GPU_PAPER.md"):
+            self.assertNotRegex(name, clash)
+
+    def test_the_settlement_paper_files_are_saved_checked_for_clashes_and_kept(self):
+        save = SCAN_STEPS["Save ledgers"]
+        added = re.search(r"git add (.*)", save).group(1)
+        for pattern in ("settle_paper_state.json", "settle_paper_log*.jsonl"):
+            self.assertIn(pattern, added)
+            self.assertIn(pattern, SCAN_STEPS["Keep this run's ledgers if saving failed"])
+        clash = re.compile(re.search(r"grep -qE '([^']+)'", save).group(1))
+        for name in ("settle_paper_state.json", "settle_paper_log_2026-12.jsonl"):
+            self.assertRegex(name, clash)
+        for name in ("settle_paper.py", "SETTLE_PAPER.md"):
             self.assertNotRegex(name, clash)
 
 
