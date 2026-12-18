@@ -1,5 +1,5 @@
 {
-  "cash": 46.13947865760137,
+  "cash": 45.115978657601374,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -11052,6 +11052,133 @@
       "pnl": -0.5039021739130435,
       "closed": "2026-12-16T18:46:32.023850+00:00",
       "hold_pnl": -1.027
+    },
+    {
+      "asset": "590690194421977381770704088432059858543844510675185883301792808772246175744",
+      "condition": "0x014e519d05e3d156e11e54838a47fef11a000000000000000000000000000000",
+      "title": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe Finals Playoffs",
+      "outcome": "magic",
+      "event": "cs2-mgc-fnc-2026-12-18",
+      "price": 0.53,
+      "shares": 1.8867924528301885,
+      "stake": 1.0,
+      "fee": 0.023499999999999997,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "Wyking"
+      ],
+      "holders": {
+        "0xc3f8c1d0d76592e8eb5eef544a371786f9ee60d6": {
+          "name": "Wyking",
+          "size": 4714.2099,
+          "entry": 0.5299,
+          "win_rate": 0.6159420289855072,
+          "roi": 0.2358177922634743,
+          "n": 138,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 78436.61,
+        "trades": 182,
+        "wallets": 56,
+        "ours_share": 0.8684,
+        "side_share": 0.8684,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.64,
+        "top_wallet_usd": 50199.56,
+        "price_move": 0.06,
+        "window_h": 6,
+        "reached_back_h": 5.94,
+        "truncated": false,
+        "flags": [
+          "whale"
+        ]
+      },
+      "audit": {
+        "code": "8d17a6bf6aba",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-18T09:46:48.066143+00:00",
+        "book": {
+          "asks": [
+            [
+              0.53,
+              11005.0
+            ],
+            [
+              0.54,
+              14590.417776
+            ],
+            [
+              0.55,
+              9627.55
+            ],
+            [
+              0.56,
+              2464.66
+            ],
+            [
+              0.57,
+              6494.0
+            ]
+          ],
+          "bids": [
+            [
+              0.52,
+              157115.345931
+            ],
+            [
+              0.51,
+              127886.973458
+            ],
+            [
+              0.5,
+              490.0
+            ],
+            [
+              0.49,
+              35047.7
+            ],
+            [
+              0.48,
+              193.33
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797587207782",
+          "hash": "47303a97989bf16436fa1c1e44487bd3411baeb1"
+        }
+      },
+      "opened": "2026-12-18T09:46:48.066209+00:00",
+      "ends": "2026-12-19T00:00:05.196683+00:00"
     }
   ],
   "auto": {
