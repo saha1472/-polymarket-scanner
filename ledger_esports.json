@@ -1,5 +1,5 @@
 {
-  "cash": 45.115978657601374,
+  "cash": 44.096978657601376,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -11180,6 +11180,131 @@
       "opened": "2026-12-18T09:46:48.066209+00:00",
       "ends": "2026-12-19T00:00:05.196683+00:00",
       "stops": {}
+    },
+    {
+      "asset": "633709968037764489572972803798809791402482649062379612231203053400567578624",
+      "condition": "0x0166aac91caa766be9119916e30bfacd6d000000000000000000000000000000",
+      "title": "Counter-Strike: Alliance vs EYEBALLERS (BO3) - Svenska Cupen Playoffs",
+      "outcome": "Alliance",
+      "event": "cs2-all-eye-2026-12-18",
+      "price": 0.62,
+      "shares": 1.6129032258064517,
+      "stake": 1.0,
+      "fee": 0.019000000000000003,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "Wyking"
+      ],
+      "holders": {
+        "0xc3f8c1d0d76592e8eb5eef544a371786f9ee60d6": {
+          "name": "Wyking",
+          "size": 2197.4851,
+          "entry": 0.6199,
+          "win_rate": 0.6159420289855072,
+          "roi": 0.2358177922634743,
+          "n": 138,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 11317.54,
+        "trades": 88,
+        "wallets": 54,
+        "ours_share": 0.5624,
+        "side_share": 0.5624,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.3472,
+        "top_wallet_usd": 3929.15,
+        "price_move": 0.0607,
+        "window_h": 6,
+        "reached_back_h": 5.99,
+        "truncated": false,
+        "flags": []
+      },
+      "audit": {
+        "code": "03f7d23c8845",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-18T12:17:30.652850+00:00",
+        "book": {
+          "asks": [
+            [
+              0.62,
+              219.32
+            ],
+            [
+              0.63,
+              1334.19
+            ],
+            [
+              0.64,
+              575.0
+            ],
+            [
+              0.65,
+              366.69
+            ],
+            [
+              0.66,
+              337.0
+            ]
+          ],
+          "bids": [
+            [
+              0.61,
+              4971.99
+            ],
+            [
+              0.6,
+              256.3
+            ],
+            [
+              0.59,
+              423.48
+            ],
+            [
+              0.58,
+              47612.673769
+            ],
+            [
+              0.57,
+              478.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797596236547",
+          "hash": "1ab8abf42ec4aada749b5e421274ba269c5f70cb"
+        }
+      },
+      "opened": "2026-12-18T12:17:30.652913+00:00",
+      "ends": "2026-12-19T00:01:05.483655+00:00"
     }
   ],
   "auto": {
