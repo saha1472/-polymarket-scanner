@@ -3293,10 +3293,17 @@
   },
   "trader_watch": {
     "Tokor": {
-      "paused": true,
-      "since": "2026-11-18T17:16:30.216699+00:00",
-      "why": "our last 17 copies: -24% per bet (\u00b114%)",
-      "history": []
+      "paused": false,
+      "judge_from": "2026-12-18T17:16:31.489070+00:00",
+      "why": "flag expired after 30 days",
+      "history": [
+        {
+          "flagged": "2026-11-18T17:16:30.216699+00:00",
+          "ended": "2026-12-18T17:16:31.489070+00:00",
+          "how": "expired",
+          "why": "our last 17 copies: -24% per bet (\u00b114%)"
+        }
+      ]
     }
   }
 }
