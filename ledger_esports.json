@@ -1,5 +1,5 @@
 {
-  "cash": 46.25610829850216,
+  "cash": 45.23760829850216,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -11410,6 +11410,135 @@
       "stops": {},
       "closed": "2026-12-18T22:45:57.496502+00:00",
       "pnl": 0.5939032258064517
+    },
+    {
+      "asset": "633225535949216046981321495903034080058155880559850911885490859244882231296",
+      "condition": "0x0166649886f36a1b88dfc7998beecb10a9000000000000000000000000000000",
+      "title": "Valorant: Fnatic vs LOUD (BO3) - SEN City Classic Group  Stage",
+      "outcome": "Fnatic",
+      "event": "val-fnc1-loud-2026-12-19",
+      "price": 0.63,
+      "shares": 1.5873015873015872,
+      "stake": 1.0,
+      "fee": 0.0185,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "Wyking"
+      ],
+      "holders": {
+        "0xc3f8c1d0d76592e8eb5eef544a371786f9ee60d6": {
+          "name": "Wyking",
+          "size": 132.7631,
+          "entry": 0.62,
+          "win_rate": 0.5942028985507246,
+          "roi": 0.16932707529577912,
+          "n": 138,
+          "alt": false
+        }
+      },
+      "flow": {
+        "usd": 2640.75,
+        "trades": 26,
+        "wallets": 22,
+        "ours_share": 0.9719,
+        "side_share": 0.9719,
+        "ours_is_bigger": true,
+        "top_wallet_share": 0.5922,
+        "top_wallet_usd": 1563.83,
+        "price_move": 0.0,
+        "window_h": 6,
+        "reached_back_h": 4.33,
+        "truncated": false,
+        "flags": [
+          "one_sided",
+          "whale"
+        ]
+      },
+      "audit": {
+        "code": "6633ef7519da",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-19T17:54:54.259324+00:00",
+        "trigger_sha": "c7f0cbb857eb",
+        "book": {
+          "asks": [
+            [
+              0.63,
+              6943.074768
+            ],
+            [
+              0.65,
+              3122.13
+            ],
+            [
+              0.66,
+              9784.65
+            ],
+            [
+              0.67,
+              3842.13
+            ],
+            [
+              0.68,
+              3751.87
+            ]
+          ],
+          "bids": [
+            [
+              0.62,
+              16107.496842
+            ],
+            [
+              0.61,
+              636.96
+            ],
+            [
+              0.6,
+              3648.99
+            ],
+            [
+              0.59,
+              8763.57
+            ],
+            [
+              0.58,
+              1189.08
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797702882021",
+          "hash": "b94e0bcb00ee4e902b1b5d5afb0408758d93ebd3"
+        }
+      },
+      "opened": "2026-12-19T17:54:54.259400+00:00",
+      "ends": "2026-12-20T00:00:11.390636+00:00"
     }
   ],
   "auto": {
