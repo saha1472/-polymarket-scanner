@@ -1,9 +1,23 @@
 {
  "started": 1797483384.6143115,
- "open": {},
+ "open": {
+  "0x7ee09585824a8dc9269cd8c45c56861c525acecb574a05420ee3274fd2c1f736": {
+   "t": 1797855998.362421,
+   "side": "YES",
+   "event": "1455775",
+   "question": "Will the Fear & Greed Index be between 35 and 44 on December 18?",
+   "shares": 10.080645161290322,
+   "cost": 10.0,
+   "fee": 0.0007999999999999896,
+   "price": 0.9920000000000001,
+   "depth": 3115.0,
+   "end": "2026-12-19T04:59:00Z"
+  }
+ },
  "events": [
   "1493464",
-  "659673"
+  "659673",
+  "1455775"
  ],
  "supply_hour": 499404
 }
