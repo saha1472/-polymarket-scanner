@@ -1,8 +1,22 @@
 {
  "started": 1797483384.6143115,
- "open": {},
+ "open": {
+  "0x64f5ebfccfa16fb4754389244a351a62c20eb2f1bf7e26761ada707df2e302ef": {
+   "t": 1797820015.458901,
+   "side": "NO",
+   "event": "659673",
+   "question": "Will Professor X die in Avengers: Doomsday?",
+   "shares": 10.309278350515465,
+   "cost": 10.0,
+   "fee": 0.0030000000000000027,
+   "price": 0.97,
+   "depth": 36474.03,
+   "end": "2026-12-19T04:59:00Z"
+  }
+ },
  "events": [
-  "1493464"
+  "1493464",
+  "659673"
  ],
  "supply_hour": 499394
 }
