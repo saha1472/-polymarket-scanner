@@ -94,3 +94,4 @@
 {"proposed": 33, "one_sided": 14, "ask_above": 2, "undetermined": 1, "candidate": 0, "out_of_window": 16, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1797811896.225492, "truncated": false}
 {"kind": "settled", "t": 1797813064.127921, "opened": 1797487892.3909883, "event": "1493464", "side": "NO", "question": "Spread: Oregon Ducks (-15.5)", "payout": 0.0, "cost": 10.0055, "pnl": -10.0055, "days": 3.7635617700550292, "condition": "0x20fa8cccfaf1473f06c106b93a31c6d189fd5d40058ff1c2e01d94973b3f2a84"}
 {"proposed": 47, "one_sided": 0, "ask_above": 0, "undetermined": 1, "candidate": 0, "out_of_window": 46, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1797814905.4265327, "truncated": false}
+{"proposed": 47, "one_sided": 0, "ask_above": 0, "undetermined": 1, "candidate": 0, "out_of_window": 46, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1797818487.2721646, "truncated": false}
