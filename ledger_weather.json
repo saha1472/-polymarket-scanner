@@ -1,5 +1,5 @@
 {
-  "cash": 58.36471654054305,
+  "cash": 56.35481654054305,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -14642,6 +14642,226 @@
       "opened": "2026-12-20T16:32:08.173821+00:00",
       "ends": "2026-12-21T00:00:14.185576+00:00",
       "stops": {}
+    },
+    {
+      "asset": "1220831830755641179857638097608952865439242136675295550731461707620579018240",
+      "condition": "0x02b2f7615b1ec245b5d3bc5497df716120000b00000000000000000000000600",
+      "title": "Will the highest temperature in Hong Kong be 19\u00b0C on December 22?",
+      "outcome": "Yes",
+      "event": "highest-temperature-in-hong-kong-on-december-22-2026",
+      "price": 0.55,
+      "shares": 1.8181818181818181,
+      "stake": 1.0,
+      "fee": 0.0045,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "BeresBalu"
+      ],
+      "holders": {
+        "0x5f7f573300981824c46a26372e98c16055bc759d": {
+          "name": "BeresBalu",
+          "size": 215.8176,
+          "entry": 0.5283,
+          "win_rate": 0.6,
+          "roi": 0.11731378211320943,
+          "n": 350,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "c0776878a8c7",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-21T06:48:03.895910+00:00",
+        "book": {
+          "asks": [
+            [
+              0.55,
+              795.92
+            ],
+            [
+              0.56,
+              135.1
+            ],
+            [
+              0.57,
+              1596.57
+            ],
+            [
+              0.58,
+              26.0
+            ],
+            [
+              0.59,
+              19.75
+            ]
+          ],
+          "bids": [
+            [
+              0.54,
+              9.18
+            ],
+            [
+              0.53,
+              25.0
+            ],
+            [
+              0.52,
+              40.1
+            ],
+            [
+              0.51,
+              65.39
+            ],
+            [
+              0.5,
+              100.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797835683214",
+          "hash": "261390191e81c0742d3fa2d51d35620c3437a6a6"
+        }
+      },
+      "opened": "2026-12-21T06:48:03.896000+00:00",
+      "ends": "2026-12-22T00:00:09.694268+00:00"
+    },
+    {
+      "asset": "1280783885054800026716582588464192919490650503000520341276136429907630621952",
+      "condition": "0x02d4e5e2a4371ce59fccb8fd918428fd74000b00000000000000000000000500",
+      "title": "Will the highest temperature in Tokyo be 10\u00b0C on December 22?",
+      "outcome": "Yes",
+      "event": "highest-temperature-in-tokyo-on-december-22-2026",
+      "price": 0.46,
+      "shares": 2.1739130434782608,
+      "stake": 1.0,
+      "fee": 0.0054,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "BeresBalu"
+      ],
+      "holders": {
+        "0x5f7f573300981824c46a26372e98c16055bc759d": {
+          "name": "BeresBalu",
+          "size": 225.0,
+          "entry": 0.4643,
+          "win_rate": 0.6,
+          "roi": 0.11731378211320943,
+          "n": 350,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "c0776878a8c7",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-21T06:48:04.141245+00:00",
+        "book": {
+          "asks": [
+            [
+              0.46,
+              5.0
+            ],
+            [
+              0.48,
+              145.14
+            ],
+            [
+              0.49,
+              80.07
+            ],
+            [
+              0.5,
+              29.93
+            ],
+            [
+              0.51,
+              5.0
+            ]
+          ],
+          "bids": [
+            [
+              0.45,
+              70.0
+            ],
+            [
+              0.44,
+              528.94
+            ],
+            [
+              0.43,
+              1742.1
+            ],
+            [
+              0.42,
+              25.86
+            ],
+            [
+              0.41,
+              5.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797835683164",
+          "hash": "b507386e89161243bb78e1323bdf7f6ae8c65e62"
+        }
+      },
+      "opened": "2026-12-21T06:48:04.141375+00:00",
+      "ends": "2026-12-22T00:00:09.939631+00:00"
     }
   ],
   "paused": false,
