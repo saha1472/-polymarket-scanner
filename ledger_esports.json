@@ -1,5 +1,5 @@
 {
-  "cash": 45.75948131437517,
+  "cash": 44.73798131437517,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -11641,6 +11641,131 @@
       "pnl": -0.4966269841269842,
       "closed": "2026-12-19T21:06:14.774009+00:00",
       "hold_pnl": 0.5688015873015873
+    },
+    {
+      "asset": "826863626070070421561022910107753331476965433721283210439035109848790335489",
+      "condition": "0x01d3fcfc79da5b0bc913aa38e4e6ebd617000000000000000000000000000000",
+      "title": "Dota 2: Team Synapse vs Team Lynx (BO3) - Esports Pro Circuit  Seed Stage Group A",
+      "outcome": "Team Lynx",
+      "event": "dota2-synaps-lynx-2026-12-21",
+      "price": 0.57,
+      "shares": 1.7543859649122808,
+      "stake": 1.0,
+      "fee": 0.021500000000000005,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "OneTap011"
+      ],
+      "holders": {
+        "0xef2a8c7c03ab8aba3e1fc6904aa6e67e079c25c5": {
+          "name": "OneTap011",
+          "size": 159.8663,
+          "entry": 0.5555,
+          "win_rate": 0.5819774718397998,
+          "roi": 0.2764875472779775,
+          "n": 799,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 3386.44,
+        "trades": 66,
+        "wallets": 42,
+        "ours_share": 0.3794,
+        "side_share": 0.6206,
+        "ours_is_bigger": false,
+        "top_wallet_share": 0.3651,
+        "top_wallet_usd": 1236.34,
+        "price_move": -0.04,
+        "window_h": 6,
+        "reached_back_h": 2.97,
+        "truncated": false,
+        "flags": []
+      },
+      "audit": {
+        "code": "87a35a420c3f",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-21T19:31:24.875462+00:00",
+        "book": {
+          "asks": [
+            [
+              0.57,
+              10.0
+            ],
+            [
+              0.58,
+              33.531724
+            ],
+            [
+              0.59,
+              529.65
+            ],
+            [
+              0.6,
+              1235.0
+            ],
+            [
+              0.61,
+              1075.65
+            ]
+          ],
+          "bids": [
+            [
+              0.56,
+              1093.51
+            ],
+            [
+              0.55,
+              1563.653641
+            ],
+            [
+              0.54,
+              3165.99
+            ],
+            [
+              0.53,
+              3552.81
+            ],
+            [
+              0.52,
+              1075.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1797881468685",
+          "hash": "3236ef3abec3cba0bf729b7676bbd5045a470f4b"
+        }
+      },
+      "opened": "2026-12-21T19:31:24.875531+00:00",
+      "ends": "2026-12-22T00:00:04.455677+00:00"
     }
   ],
   "auto": {
