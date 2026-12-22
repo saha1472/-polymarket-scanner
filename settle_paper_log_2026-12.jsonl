@@ -137,3 +137,4 @@
 {"proposed": 94, "one_sided": 0, "ask_above": 0, "undetermined": 14, "candidate": 0, "out_of_window": 80, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1797952318.1447659, "truncated": false}
 {"proposed": 57, "one_sided": 0, "ask_above": 0, "undetermined": 0, "candidate": 0, "out_of_window": 57, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1797955907.009074, "truncated": false}
 {"proposed": 48, "one_sided": 0, "ask_above": 0, "undetermined": 0, "candidate": 0, "out_of_window": 48, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1797959502.8362427, "truncated": false}
+{"proposed": 61, "one_sided": 0, "ask_above": 0, "undetermined": 0, "candidate": 0, "out_of_window": 61, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1797963123.3481407, "truncated": false}
