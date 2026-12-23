@@ -1,5 +1,5 @@
 {
-  "cash": 59.60943418701326,
+  "cash": 59.74439782337689,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -15006,7 +15006,7 @@
       "order": "market",
       "fee_rate": 0.01,
       "fee_src": "market",
-      "status": "open",
+      "status": "won",
       "traders": [
         "METARNostradamus"
       ],
@@ -15118,7 +15118,119 @@
           "bid": 0.30786099999999994,
           "pnl": -0.6513579545454545
         }
-      }
+      },
+      "closed": "2026-12-23T15:31:08.654814+00:00",
+      "pnl": 0.13516363636363646
+    },
+    {
+      "asset": "1258174165910262038185914912073207654011270069376788174914797277663096472577",
+      "condition": "0x02c819f18c5d9ff3cf4f94ef5e22a080f4000b00000000000000000000000400",
+      "title": "Will the lowest temperature in Miami be between 72\u00b0F and 73\u00b0F on December 24?",
+      "outcome": "No",
+      "event": "lowest-temperature-in-miami-on-december-24-2026",
+      "price": 0.86,
+      "shares": 1.1627906976744187,
+      "stake": 1.0,
+      "fee": 0.0014000000000000004,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "METARNostradamus"
+      ],
+      "holders": {
+        "0x6cd2a3a01603eb9b0b18d2d17a330f7521508eaa": {
+          "name": "METARNostradamus",
+          "size": 59.9426,
+          "entry": 0.8341,
+          "win_rate": 0.7236842105263158,
+          "roi": 0.1687398540028174,
+          "n": 684,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "9c96e2454e7f",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-23T15:33:11.049542+00:00",
+        "book": {
+          "asks": [
+            [
+              0.86,
+              5.0
+            ],
+            [
+              0.87,
+              18.72
+            ],
+            [
+              0.9,
+              5.0
+            ],
+            [
+              0.96,
+              5.0
+            ],
+            [
+              0.98,
+              5.09
+            ]
+          ],
+          "bids": [
+            [
+              0.84,
+              5.0
+            ],
+            [
+              0.82,
+              4.101111
+            ],
+            [
+              0.76,
+              19.0
+            ],
+            [
+              0.71,
+              20.0
+            ],
+            [
+              0.56,
+              10.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798039966301",
+          "hash": "d6b2ddb423db4edb4dd2706bb5576792a8890507"
+        }
+      },
+      "opened": "2026-12-23T15:33:11.049594+00:00",
+      "ends": "2026-12-24T00:01:31.690773+00:00"
     }
   ],
   "paused": false,
