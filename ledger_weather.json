@@ -1,5 +1,5 @@
 {
-  "cash": 59.74439782337689,
+  "cash": 57.739097823376895,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -15234,6 +15234,226 @@
       "opened": "2026-12-23T15:33:11.049594+00:00",
       "ends": "2026-12-24T00:01:31.690773+00:00",
       "stops": {}
+    },
+    {
+      "asset": "1002296086062212079892732187910313421322232231152896974766276621384997144065",
+      "condition": "0x0237478c12837d269c26cf9133d9c95dea000b00000000000000000000000600",
+      "title": "Will the lowest temperature in London be 13\u00b0C on December 25?",
+      "outcome": "No",
+      "event": "lowest-temperature-in-london-on-december-25-2026",
+      "price": 0.74,
+      "shares": 1.3513513513513513,
+      "stake": 1.0,
+      "fee": 0.0026000000000000003,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "METARNostradamus"
+      ],
+      "holders": {
+        "0x6cd2a3a01603eb9b0b18d2d17a330f7521508eaa": {
+          "name": "METARNostradamus",
+          "size": 74.6434,
+          "entry": 0.6698,
+          "win_rate": 0.7271407837445574,
+          "roi": 0.1788684832123566,
+          "n": 689,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "29f5f4a0b5bc",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-24T03:34:33.878713+00:00",
+        "book": {
+          "asks": [
+            [
+              0.74,
+              5.0
+            ],
+            [
+              0.75,
+              563.25
+            ],
+            [
+              0.76,
+              55.0
+            ],
+            [
+              0.77,
+              5.0
+            ],
+            [
+              0.8,
+              10.55
+            ]
+          ],
+          "bids": [
+            [
+              0.7,
+              30.45
+            ],
+            [
+              0.69,
+              20.0
+            ],
+            [
+              0.68,
+              20.0
+            ],
+            [
+              0.64,
+              5.0
+            ],
+            [
+              0.63,
+              5.29
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798083273277",
+          "hash": "d44f99b8f8aac98ebffc118cc7ec106c29cae612"
+        }
+      },
+      "opened": "2026-12-24T03:34:33.878806+00:00",
+      "ends": "2026-12-25T00:00:12.141730+00:00"
+    },
+    {
+      "asset": "965482267817535324041834865657254839870972824103381733950908180946934040064",
+      "condition": "0x0222718fa964267b596042f05d1a4e0737000b00000000000000000000000600",
+      "title": "Will the highest temperature in Seoul (Incheon) be 3\u00b0C on December 25?",
+      "outcome": "Yes",
+      "event": "highest-temperature-in-seoul-on-december-25-2026",
+      "price": 0.73,
+      "shares": 1.36986301369863,
+      "stake": 1.0,
+      "fee": 0.0026999999999999997,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "BeresBalu"
+      ],
+      "holders": {
+        "0x5f7f573300981824c46a26372e98c16055bc759d": {
+          "name": "BeresBalu",
+          "size": 239.04,
+          "entry": 0.6417,
+          "win_rate": 0.6067073170731707,
+          "roi": 0.11109340247054846,
+          "n": 328,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "29f5f4a0b5bc",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-24T03:34:34.181373+00:00",
+        "book": {
+          "asks": [
+            [
+              0.73,
+              97.4
+            ],
+            [
+              0.74,
+              637.0
+            ],
+            [
+              0.75,
+              3045.64
+            ],
+            [
+              0.76,
+              6.29
+            ],
+            [
+              0.77,
+              46.37
+            ]
+          ],
+          "bids": [
+            [
+              0.7,
+              122.8
+            ],
+            [
+              0.69,
+              120.0
+            ],
+            [
+              0.68,
+              231.0
+            ],
+            [
+              0.67,
+              15.79
+            ],
+            [
+              0.66,
+              14.7
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798083273492",
+          "hash": "5e79e0445b4e0777de5495b371e343a8fc00dea1"
+        }
+      },
+      "opened": "2026-12-24T03:34:34.181455+00:00",
+      "ends": "2026-12-25T00:00:12.444309+00:00"
     }
   ],
   "paused": false,
