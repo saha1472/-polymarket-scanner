@@ -1,5 +1,5 @@
 {
-  "cash": 50.9109677236645,
+  "cash": 49.9091077236645,
   "bets": [
     {
       "asset": "26922035314154497018737638829774069315488348073215105242613348160492279741517",
@@ -1994,6 +1994,116 @@
       },
       "closed": "2026-12-14T08:16:01.484436+00:00",
       "pnl": 0.48923731343283566
+    },
+    {
+      "asset": "1089285678445700780367684372949168713571798522291333857743011064206231340288",
+      "condition": "0x0268838b622ac57d70017da303913dc221008000000000000000000000000500",
+      "title": "Will Trump Accounts: Official App be #1 Free App in the US Apple App Store on December 25?",
+      "outcome": "Yes",
+      "event": "1-free-app-in-the-us-apple-app-store-on-december-25",
+      "price": 0.814,
+      "shares": 1.2285012285012287,
+      "stake": 1.0,
+      "fee": 0.001860000000000001,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "MolodoyKGB"
+      ],
+      "holders": {
+        "0x23679ad688b8a568110d2218350a76980de44be4": {
+          "name": "MolodoyKGB",
+          "size": 150.0,
+          "entry": 0.8655,
+          "win_rate": 0.6517857142857143,
+          "roi": 0.2691970059389633,
+          "n": 112,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "7354831434ab",
+        "scan": "TECH",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.04,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-25T10:16:53.295807+00:00",
+        "book": {
+          "asks": [
+            [
+              0.814,
+              40.0
+            ],
+            [
+              0.815,
+              26.63
+            ],
+            [
+              0.816,
+              20.0
+            ],
+            [
+              0.823,
+              5.0
+            ],
+            [
+              0.897,
+              7.02
+            ]
+          ],
+          "bids": [
+            [
+              0.506,
+              15.0
+            ],
+            [
+              0.25,
+              100.0
+            ],
+            [
+              0.15,
+              105.0
+            ],
+            [
+              0.12,
+              16.66
+            ],
+            [
+              0.1,
+              39.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.001",
+          "timestamp": "1798193812551",
+          "hash": "8421eab55bb49c6107b5a51c1a2662772e040d3e"
+        }
+      },
+      "opened": "2026-12-25T10:16:53.295863+00:00",
+      "ends": "2026-12-26T00:00:03.293970+00:00"
     }
   ]
 }
