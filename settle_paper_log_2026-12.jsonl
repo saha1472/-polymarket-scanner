@@ -195,3 +195,4 @@
 {"kind": "settled", "t": 1798158702.09659, "opened": 1797855998.362421, "event": "1455775", "side": "YES", "question": "Will the Fear & Greed Index be between 35 and 44 on December 18?", "payout": 1.0, "cost": 10.0008, "pnl": 0.079845161, "days": 3.5035154417709067, "condition": "0x7ee09585824a8dc9269cd8c45c56861c525acecb574a05420ee3274fd2c1f736"}
 {"proposed": 61, "one_sided": 1, "ask_above": 1, "undetermined": 0, "candidate": 0, "out_of_window": 59, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1798161116.2273483, "truncated": false}
 {"proposed": 69, "one_sided": 0, "ask_above": 0, "undetermined": 0, "candidate": 0, "out_of_window": 69, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1798164489.822912, "truncated": false}
+{"proposed": 76, "one_sided": 2, "ask_above": 0, "undetermined": 0, "candidate": 0, "out_of_window": 74, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1798168330.288339, "truncated": false}
