@@ -2008,7 +2008,7 @@
       "order": "market",
       "fee_rate": 0.01,
       "fee_src": "market",
-      "status": "open",
+      "status": "lost",
       "traders": [
         "MolodoyKGB"
       ],
@@ -2120,7 +2120,9 @@
           "bid": 0.24912000999999998,
           "pnl": -0.6958157616707616
         }
-      }
+      },
+      "closed": "2026-12-25T19:16:15.568765+00:00",
+      "pnl": -1.00186
     }
   ]
 }
