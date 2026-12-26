@@ -1,5 +1,5 @@
 {
-  "cash": 55.604302886101294,
+  "cash": 54.60040288610129,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -15846,7 +15846,7 @@
       "order": "market",
       "fee_rate": 0.01,
       "fee_src": "market",
-      "status": "open",
+      "status": "lost",
       "traders": [
         "pashnin"
       ],
@@ -15943,7 +15943,9 @@
       },
       "opened": "2026-12-25T16:25:41.183418+00:00",
       "ends": "2026-12-26T00:00:13.345450+00:00",
-      "stops": {}
+      "stops": {},
+      "closed": "2026-12-26T19:21:15.203410+00:00",
+      "pnl": -1.0028
     },
     {
       "asset": "1142161069072864445154520170473499558162986536424705666492844711432343782912",
@@ -16168,6 +16170,117 @@
       "opened": "2026-12-25T16:34:05.755313+00:00",
       "ends": "2026-12-26T00:00:14.256698+00:00",
       "stops": {}
+    },
+    {
+      "asset": "957838076296967235878512911445946471058850469472926552528737124120180819200",
+      "condition": "0x021e1dfcd6f2334d27705e84bbce2a7e5e000b00000000000000000000000500",
+      "title": "Will the highest temperature in Houston be between 62\u00b0F and 63\u00b0F on December 27?",
+      "outcome": "Yes",
+      "event": "highest-temperature-in-houston-on-december-27-2026",
+      "price": 0.61,
+      "shares": 1.639344262295082,
+      "stake": 1.0,
+      "fee": 0.0039000000000000003,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "pashnin"
+      ],
+      "holders": {
+        "0x041c2b28ebbb5dde7c4663b7c73f58ebea888c1f": {
+          "name": "pashnin",
+          "size": 514.3332,
+          "entry": 0.63,
+          "win_rate": 0.5919811320754716,
+          "roi": 0.2959376034170658,
+          "n": 424,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "fd9a0be7a432",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-26T19:22:12.677369+00:00",
+        "trigger_sha": "1cfad3c2f9fc",
+        "book": {
+          "asks": [
+            [
+              0.61,
+              70.0
+            ],
+            [
+              0.62,
+              3995.91
+            ],
+            [
+              0.63,
+              15.04
+            ],
+            [
+              0.64,
+              91.95
+            ],
+            [
+              0.65,
+              50.71
+            ]
+          ],
+          "bids": [
+            [
+              0.57,
+              27.2
+            ],
+            [
+              0.56,
+              45.72
+            ],
+            [
+              0.55,
+              5.69
+            ],
+            [
+              0.54,
+              5.67
+            ],
+            [
+              0.53,
+              75.65
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798312931099",
+          "hash": "57cbd1150c77c7a98e1c9707449e654064bc1652"
+        }
+      },
+      "opened": "2026-12-26T19:22:12.677422+00:00",
+      "ends": "2026-12-27T00:00:14.569196+00:00"
     }
   ],
   "paused": false,
