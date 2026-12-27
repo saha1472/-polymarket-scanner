@@ -1,5 +1,5 @@
 {
-  "cash": 54.60040288610129,
+  "cash": 54.77167347433659,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -15735,7 +15735,7 @@
       "order": "market",
       "fee_rate": 0.01,
       "fee_src": "market",
-      "status": "open",
+      "status": "won",
       "traders": [
         "BeresBalu"
       ],
@@ -15831,7 +15831,9 @@
       },
       "opened": "2026-12-25T15:34:57.050108+00:00",
       "ends": "2026-12-26T00:02:52.747900+00:00",
-      "stops": {}
+      "stops": {},
+      "closed": "2026-12-27T01:01:17.333971+00:00",
+      "pnl": 0.17497058823529416
     },
     {
       "asset": "1342705321263917863652037904361665721164153053462009743107696813438119446016",
@@ -16282,6 +16284,116 @@
       "opened": "2026-12-26T19:22:12.677422+00:00",
       "ends": "2026-12-27T00:00:14.569196+00:00",
       "stops": {}
+    },
+    {
+      "asset": "1256168698406030333804551172677847365405195372377999278143547514948228744704",
+      "condition": "0x02c6f75e9fd13f2848ba690f461a47ea60000b00000000000000000000000600",
+      "title": "Will the highest temperature in Beijing be 5\u00b0C on December 28?",
+      "outcome": "Yes",
+      "event": "highest-temperature-in-beijing-on-december-28-2026",
+      "price": 0.48,
+      "shares": 2.0833333333333335,
+      "stake": 1.0,
+      "fee": 0.005200000000000001,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "BeresBalu"
+      ],
+      "holders": {
+        "0x5f7f573300981824c46a26372e98c16055bc759d": {
+          "name": "BeresBalu",
+          "size": 225.0,
+          "entry": 0.45,
+          "win_rate": 0.6246056782334385,
+          "roi": 0.10146117201479139,
+          "n": 317,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "5681dd8f4cfd",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-27T01:02:06.687577+00:00",
+        "book": {
+          "asks": [
+            [
+              0.48,
+              40.0
+            ],
+            [
+              0.49,
+              228.0
+            ],
+            [
+              0.5,
+              98.5
+            ],
+            [
+              0.51,
+              29.97
+            ],
+            [
+              0.52,
+              14.0
+            ]
+          ],
+          "bids": [
+            [
+              0.45,
+              85.0
+            ],
+            [
+              0.44,
+              3827.3
+            ],
+            [
+              0.43,
+              21686.0
+            ],
+            [
+              0.39,
+              22.62
+            ],
+            [
+              0.38,
+              22.12
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798333325302",
+          "hash": "8daaae750c4cbdd7593f8b791c1db2dfd514cfab"
+        }
+      },
+      "opened": "2026-12-27T01:02:06.687632+00:00",
+      "ends": "2026-12-28T00:00:08.996469+00:00"
     }
   ],
   "paused": false,
