@@ -1,5 +1,5 @@
 {
-  "cash": 54.77167347433659,
+  "cash": 53.768173474336585,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -15962,7 +15962,7 @@
       "order": "market",
       "fee_rate": 0.01,
       "fee_src": "market",
-      "status": "open",
+      "status": "lost",
       "traders": [
         "pashnin"
       ],
@@ -16059,7 +16059,9 @@
       },
       "opened": "2026-12-25T16:25:41.455257+00:00",
       "ends": "2026-12-26T00:00:13.617283+00:00",
-      "stops": {}
+      "stops": {},
+      "closed": "2026-12-27T06:16:14.170957+00:00",
+      "pnl": -1.003
     },
     {
       "asset": "972850472108301687238062640692380102873038119863489672169851898120512734464",
@@ -16395,10 +16397,120 @@
       "opened": "2026-12-27T01:02:06.687632+00:00",
       "ends": "2026-12-28T00:00:08.996469+00:00",
       "stops": {}
+    },
+    {
+      "asset": "1117512408935792843550492480999964851627510909033131497796987397080398956288",
+      "condition": "0x02787d5701c6ecac0f73723efb2d1b2bca000b00000000000000000000000700",
+      "title": "Will the highest temperature in Helsinki be 5\u00b0C on December 28?",
+      "outcome": "Yes",
+      "event": "highest-temperature-in-helsinki-on-december-28-2026",
+      "price": 0.65,
+      "shares": 1.5384615384615383,
+      "stake": 1.0,
+      "fee": 0.0034999999999999996,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "pashnin"
+      ],
+      "holders": {
+        "0x041c2b28ebbb5dde7c4663b7c73f58ebea888c1f": {
+          "name": "pashnin",
+          "size": 297.116,
+          "entry": 0.6269,
+          "win_rate": 0.5911214953271028,
+          "roi": 0.29601018305869514,
+          "n": 428,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "6588ee39d295",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-27T06:17:10.790121+00:00",
+        "book": {
+          "asks": [
+            [
+              0.65,
+              6.77
+            ],
+            [
+              0.66,
+              25.34
+            ],
+            [
+              0.67,
+              138.52
+            ],
+            [
+              0.68,
+              56.0
+            ],
+            [
+              0.69,
+              66.5
+            ]
+          ],
+          "bids": [
+            [
+              0.62,
+              13.86
+            ],
+            [
+              0.61,
+              45.62
+            ],
+            [
+              0.6,
+              5.05
+            ],
+            [
+              0.59,
+              5.02
+            ],
+            [
+              0.57,
+              9.93
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798352225911",
+          "hash": "c7a50725a820ba0c70e59a63509dd905789f3c39"
+        }
+      },
+      "opened": "2026-12-27T06:17:10.790240+00:00",
+      "ends": "2026-12-28T00:00:11.313495+00:00"
     }
   ],
   "paused": false,
   "auto": {
-    "reviewed": 120
+    "reviewed": 145
   }
 }
