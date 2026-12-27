@@ -1,5 +1,5 @@
 {
-  "cash": 55.196744902908016,
+  "cash": 54.192844902908014,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -16510,6 +16510,116 @@
       "opened": "2026-12-27T06:17:10.790240+00:00",
       "ends": "2026-12-28T00:00:11.313495+00:00",
       "stops": {}
+    },
+    {
+      "asset": "1094487393664314326571714244642988624892390441175101339105477560107343546112",
+      "condition": "0x026b7539b96b68fb0c9f464681d950093a000b00000000000000000000000700",
+      "title": "Will the highest temperature in Paris be 13\u00b0C on December 28?",
+      "outcome": "Yes",
+      "event": "highest-temperature-in-paris-on-december-28-2026",
+      "price": 0.61,
+      "shares": 1.639344262295082,
+      "stake": 1.0,
+      "fee": 0.0039000000000000003,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "BeresBalu"
+      ],
+      "holders": {
+        "0x5f7f573300981824c46a26372e98c16055bc759d": {
+          "name": "BeresBalu",
+          "size": 390.2731,
+          "entry": 0.5917,
+          "win_rate": 0.6242038216560509,
+          "roi": 0.101221545192248,
+          "n": 314,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "c542a34ef5a1",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-27T12:03:04.361829+00:00",
+        "book": {
+          "asks": [
+            [
+              0.61,
+              59.9
+            ],
+            [
+              0.62,
+              348.98
+            ],
+            [
+              0.63,
+              18425.84
+            ],
+            [
+              0.64,
+              281.04
+            ],
+            [
+              0.65,
+              20.0
+            ]
+          ],
+          "bids": [
+            [
+              0.59,
+              32.34
+            ],
+            [
+              0.58,
+              20.0
+            ],
+            [
+              0.57,
+              59.72
+            ],
+            [
+              0.56,
+              62.19
+            ],
+            [
+              0.55,
+              5.07
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798372983567",
+          "hash": "27eac7aa7f74064525bbc84913f0e2fbbc38addd"
+        }
+      },
+      "opened": "2026-12-27T12:03:04.361885+00:00",
+      "ends": "2026-12-28T00:00:10.596940+00:00"
     }
   ],
   "paused": false,
