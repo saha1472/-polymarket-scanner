@@ -1,19 +1,6 @@
 {
  "started": 1797483384.6143115,
- "open": {
-  "0xceb2a7a85f3bf56c24a8a5a29fbdce6992a17a4e3722c49ac5b3afe15d1554f4": {
-   "t": 1798450906.1498666,
-   "side": "NO",
-   "event": "605660",
-   "question": "US x Cuba diplomatic meeting by November 30?",
-   "shares": 10.869565217391305,
-   "cost": 10.0,
-   "fee": 0.0,
-   "price": 0.9199999999999999,
-   "depth": 949.022331,
-   "end": "2026-12-01T04:59:00Z"
-  }
- },
+ "open": {},
  "events": [
   "1493464",
   "659673",
