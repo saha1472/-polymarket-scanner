@@ -278,3 +278,4 @@
 {"proposed": 23, "one_sided": 0, "ask_above": 1, "undetermined": 0, "candidate": 0, "out_of_window": 22, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1798452715.7812312, "truncated": false}
 {"proposed": 24, "one_sided": 0, "ask_above": 1, "undetermined": 0, "candidate": 0, "out_of_window": 23, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1798456286.1093464, "truncated": false}
 {"kind": "settled", "t": 1798457770.110987, "opened": 1798450906.1498666, "event": "605660", "side": "NO", "question": "US x Cuba diplomatic meeting by November 30?", "payout": 1.0, "cost": 10.0, "pnl": 0.869565217, "days": 0.07944399444869271, "condition": "0xceb2a7a85f3bf56c24a8a5a29fbdce6992a17a4e3722c49ac5b3afe15d1554f4"}
+{"proposed": 60, "one_sided": 0, "ask_above": 0, "undetermined": 1, "candidate": 0, "out_of_window": 59, "thin": 0, "fee_unknown": 0, "full": 0, "kind": "supply", "t": 1798459866.9076269, "truncated": false}
