@@ -162,7 +162,8 @@ class ClvMath(unittest.TestCase):
         self.assertEqual(set(clv.markouts(bet(price="x", pnl=-1.0), self.HIST).values()), {None})
 
     def test_history_cleaning(self):
-        rows = [{"t": 5, "p": 0.5}, {"t": 2, "p": 0.4}, {"t": 3, "p": 1.7}, {"t": "x", "p": 0.2}, "junk", {"t": 4}]
+        rows = [{"timestamp": 5, "price": 0.5}, {"timestamp": 2, "price": "0.4"}, {"timestamp": 3, "price": 1.7},
+                {"timestamp": "x", "price": 0.2}, "junk", {"timestamp": 4}]
         self.assertEqual(clv.clean_history(rows), [[2.0, 0.4], [5.0, 0.5]])
         self.assertEqual(clv.clean_history(None), [])
 
@@ -189,36 +190,63 @@ class ClvMath(unittest.TestCase):
 
 
 class ClvFiles(unittest.TestCase):
-    def test_fetch_uses_the_documented_parameters_and_main_caches(self):
+    """The CLOB price history was retired (HTTP 410); prices now come from the data API, asked for a time window
+    around the bets (a bare "max" request gives 12-hour points, and hourly buckets are empty for old markets)."""
+
+    def run_(self, tmp, bets, get, cache=True):
+        led = os.path.join(tmp, "ledger_x.json")
+        with open(led, "w") as fh:
+            json.dump({"cash": 50, "bets": bets}, fh)
+        lines = []
+        args = [led] + (["--cache", os.path.join(tmp, "cache.json")] if cache else [])
+        self.assertEqual(clv.main(args, get=get, out=lines.append), 0)
+        return "\n".join(lines)
+
+    def recorder(self, calls):
+        def get(url, params):
+            calls.append((url, dict(params)))
+            return {"data": [{"timestamp": T0 - 10, "price": 0.5}, {"timestamp": T0 + 3600, "price": 0.6}],
+                    "pagination": {"has_more": False}}
+        return get
+
+    def test_one_window_per_token_covering_every_bet_and_no_bucket_size(self):
+        calls = []
+        with tempfile.TemporaryDirectory() as tmp:
+            bets = [bet(price=0.5), bet(price=0.55, status="lost", pnl=-1.0, opened=iso(T0 + 5 * 3600))]
+            text = self.run_(tmp, bets, self.recorder(calls))
+        self.assertEqual(clv.HISTORY_URL, "https://data-api.polymarket.com/v2/prices-history")
+        self.assertEqual(calls, [(clv.HISTORY_URL, {"token_id": "tok", "start": int(T0 - 3600), "end": int(T0 + 53 * 3600)})])
+        self.assertIn("ALL", text)
+
+    def test_the_cache_is_reused_until_the_window_changes(self):
+        calls = []
+        with tempfile.TemporaryDirectory() as tmp:
+            with open(os.path.join(tmp, "cache.json"), "w") as fh:
+                json.dump({"tok": []}, fh)                       # written by the old version: must not be trusted
+            self.run_(tmp, [bet()], self.recorder(calls))
+            self.run_(tmp, [bet()], self.recorder(calls))
+            self.assertEqual(len(calls), 1)
+            self.run_(tmp, [bet(), bet(opened=iso(T0 + 9 * 3600))], self.recorder(calls))
+            self.assertEqual(len(calls), 2)
+
+    def test_a_bet_without_a_usable_entry_time_is_not_fetched(self):
+        calls = []
+        with tempfile.TemporaryDirectory() as tmp:
+            self.run_(tmp, [bet(opened="garbage")], self.recorder(calls), cache=False)
+        self.assertEqual(calls, [])
+
+    def test_a_failed_download_is_said_out_loud_and_not_cached(self):
         calls = []
 
-        def fake_get(url, params):
-            calls.append((url, dict(params)))
-            return {"history": [{"t": T0 - 10, "p": 0.5}, {"t": T0 + 3600, "p": 0.6}]}
+        def dead(url, params):
+            calls.append(url)
+            return None
         with tempfile.TemporaryDirectory() as tmp:
-            led = os.path.join(tmp, "ledger_x.json")
-            with open(led, "w") as fh:
-                json.dump({"cash": 50, "bets": [bet(price=0.5), bet(price=0.55, status="lost", pnl=-1.0)]}, fh)
-            cache = os.path.join(tmp, "cache.json")
-            lines = []
-            self.assertEqual(clv.main([led, "--cache", cache], get=fake_get, out=lines.append), 0)
-            self.assertEqual(len(calls), 1)                       # both bets share one token: one download
-            self.assertEqual(calls[0][0], clv.HISTORY_URL)
-            self.assertEqual(calls[0][1], {"market": "tok", "interval": "max", "fidelity": "60"})
-            self.assertTrue(any("ALL" in x for x in lines))
-            self.assertEqual(clv.main([led, "--cache", cache], get=fake_get, out=lines.append), 0)
-            self.assertEqual(len(calls), 1)                       # second run: from the cache
-            with open(cache) as fh:
-                self.assertIn("tok", json.load(fh))
-
-    def test_a_failed_download_does_not_crash_or_poison_the_report(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            led = os.path.join(tmp, "ledger_x.json")
-            with open(led, "w") as fh:
-                json.dump({"cash": 50, "bets": [bet()]}, fh)
-            lines = []
-            self.assertEqual(clv.main([led], get=lambda u, p: None, out=lines.append), 0)
-            self.assertTrue(any("No settled bets" in x for x in lines))
+            text = self.run_(tmp, [bet()], dead)
+            self.assertIn("No settled bets", text)
+            self.assertIn("1 with no price history", text)
+            self.run_(tmp, [bet()], dead)
+        self.assertEqual(len(calls), 2)                          # a failure is retried on the next run
 
     def test_this_module_makes_no_network_call_on_import(self):
         # the bot's trading gate imports this file: importing must be free of side effects

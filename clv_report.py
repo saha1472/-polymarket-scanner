@@ -30,7 +30,12 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-HISTORY_URL = "https://clob.polymarket.com/prices-history"
+# The CLOB /prices-history endpoint was retired in Dec 2026 (HTTP 410). The data API is asked for a time window around
+# the bets with no bucket size, which returns the densest series it still holds (finer for recent markets). A bare
+# "interval=max" gives 12-hour points, and hourly buckets come back empty for markets older than about a month.
+HISTORY_URL = "https://data-api.polymarket.com/v2/prices-history"
+PAD_BEFORE_S = 3600
+PAD_AFTER_S = 24 * 3600        # kept past the last horizon, so a quiet market's next trade still shows the price held
 HORIZONS_H = (1, 6, 24)
 SETTLED = ("won", "lost", "split", "stopped")
 PAYOUT = {"won": 1.0, "lost": 0.0, "split": 0.5}      # a stopped bet was sold early: no final payout for it
@@ -56,10 +61,11 @@ def parse_iso(s):
 
 
 def clean_history(rows):
-    """[[t, p], ...] sorted by time from the API's {"history": [{"t","p"}]} rows; junk dropped."""
+    """[[t, p], ...] sorted by time from the API's {"data": [{"timestamp","price"}]} rows; junk dropped."""
     out = []
     for r in rows or []:
-        t, p = num(r.get("t")) if isinstance(r, dict) else None, num(r.get("p")) if isinstance(r, dict) else None
+        t = num(r.get("timestamp")) if isinstance(r, dict) else None
+        p = num(r.get("price")) if isinstance(r, dict) else None
         if t is not None and p is not None and 0 <= p <= 1:
             out.append([t, p])
     return sorted(out)
@@ -200,8 +206,8 @@ def render(report):
             "error bar across dozens of bets. 'At result' is simply the realised result per share and",
             "mostly reflects luck at small samples. Compare strategies with each other, not with zero alone.",
             "",
-            "Limits of this measurement: Polymarket's price history is hourly last-trade prices, so a later",
-            "price can be up to an hour stale; a bet bought by taking the ask starts about half a spread behind;",
+            "Limits of this measurement: Polymarket's price points are minutes to hours apart (finer for recent",
+            "markets), so a later price can be stale; a bet bought by taking the ask starts about half a spread behind;",
             "and once a bet's market has ended the final payout stands in for the price. Treat it as a direction,",
             "not a precise number."]
     return "\n".join(out)
@@ -221,9 +227,22 @@ def http_get_json(url, params, timeout=20, attempts=3):
     return None
 
 
-def fetch_history(asset, get=http_get_json):
-    data = get(HISTORY_URL, {"market": asset, "interval": "max", "fidelity": "60"})
-    return clean_history(data.get("history")) if isinstance(data, dict) else []
+def fetch_history(asset, start, end, get=http_get_json):
+    """The token's price points between two epoch seconds, or None when the download failed."""
+    data = get(HISTORY_URL, {"token_id": asset, "start": int(start), "end": int(end)})
+    return clean_history(data.get("data")) if isinstance(data, dict) else None
+
+
+def windows(ledgers):
+    """{asset: (start, end)} covering every settled bet on that token that has a usable entry time."""
+    times = {}
+    for led in ledgers.values():
+        for b in led["bets"]:
+            t = parse_iso(b.get("opened"))
+            if t is not None and b.get("status") in SETTLED and b.get("asset"):
+                times.setdefault(b["asset"], []).append(t)
+    after = max(HORIZONS_H) * 3600 + PAD_AFTER_S
+    return {a: (int(min(ts) - PAD_BEFORE_S), int(max(ts) + after)) for a, ts in times.items()}
 
 
 def load_ledger(path):
@@ -256,20 +275,27 @@ def main(argv=None, get=http_get_json, out=print):
         if led is not None:
             ledgers[os.path.basename(p)[:-5]] = led
     cache = load_cache(a.cache) if a.cache else {}
-    assets = sorted({b["asset"] for led in ledgers.values() for b in led["bets"]
-                     if b.get("status") in SETTLED and b.get("asset")})
-    fetched = 0
-    for asset in assets:
-        if asset not in cache:
-            cache[asset] = fetch_history(asset, get)
-            fetched += 1
+    spans = windows(ledgers)
+    histories, fetched, empty = {}, 0, 0
+    for asset, (t0, t1) in sorted(spans.items()):
+        key = f"{asset}|{t0}|{t1}"
+        hist = cache.get(key)
+        if hist is None:
+            hist = fetch_history(asset, t0, t1, get)
+            if hist is not None:
+                cache[key] = hist
+                fetched += 1
+        if hist:
+            histories[asset] = hist
+        else:
+            empty += 1
     if a.cache and fetched:
         tmp = a.cache + ".tmp"
         with open(tmp, "w", encoding="utf-8") as fh:
             json.dump(cache, fh)
         os.replace(tmp, a.cache)
-    out(f"{len(assets)} settled tokens ({fetched} downloaded now).\n")
-    out(render(analyse(ledgers, cache)))
+    out(f"{len(spans)} settled tokens ({fetched} downloaded now, {empty} with no price history).\n")
+    out(render(analyse(ledgers, histories)))
     return 0
 
 
