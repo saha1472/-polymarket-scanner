@@ -1,5 +1,5 @@
 {
-  "cash": 48.9036077236645,
+  "cash": 47.9036077236645,
   "bets": [
     {
       "asset": "26922035314154497018737638829774069315488348073215105242613348160492279741517",
@@ -2234,6 +2234,127 @@
       "opened": "2026-12-30T12:46:09.964965+00:00",
       "ends": "2027-01-01T00:00:03.817053+00:00",
       "stops": {}
+    },
+    {
+      "asset": "43741437826689643698845879883769901264445978511518381261009082816406824156054",
+      "condition": "0x90d5b9e53a1ae3fba489e6b665ba8d026f300133418720f0e5c31d4f423ab334",
+      "title": "Will the Ornn RTX 6000 Index be between $1.50 and $1.75 on December 31, 2026?",
+      "outcome": "Yes",
+      "event": "gpu-rental-prices-rtx-6000-end-of-december-2026",
+      "price": 0.6,
+      "shares": 1.6666666666666667,
+      "stake": 1.0,
+      "fee": 0.0,
+      "order": "market",
+      "fee_rate": 0.0,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "melonmanm",
+        "MolodoyKGB"
+      ],
+      "holders": {
+        "0x0787a58e205a70320db638113fe8da18c8800ca3": {
+          "name": "melonmanm",
+          "size": 218.72,
+          "entry": 0.4641,
+          "win_rate": 0.608,
+          "roi": 0.2538449707121199,
+          "n": 250,
+          "alt": true
+        },
+        "0x23679ad688b8a568110d2218350a76980de44be4": {
+          "name": "MolodoyKGB",
+          "size": 186.75,
+          "entry": 0.5453,
+          "win_rate": 0.6153846153846154,
+          "roi": 0.1947768602213762,
+          "n": 117,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "1c8b7ae0924d",
+        "scan": "TECH",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.04,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-30T16:27:41.814221+00:00",
+        "trigger_sha": "661f4850fc83",
+        "book": {
+          "asks": [
+            [
+              0.6,
+              30.0
+            ],
+            [
+              0.61,
+              133.03
+            ],
+            [
+              0.62,
+              104.07
+            ],
+            [
+              0.82,
+              818.03
+            ],
+            [
+              0.83,
+              882.0
+            ]
+          ],
+          "bids": [
+            [
+              0.52,
+              120.0
+            ],
+            [
+              0.33,
+              29.0
+            ],
+            [
+              0.32,
+              12.0
+            ],
+            [
+              0.29,
+              10.0
+            ],
+            [
+              0.28,
+              85.71
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798648056108",
+          "hash": "b519d1d3037d49ed88f0a7e791841a4e87415f4f"
+        }
+      },
+      "opened": "2026-12-30T16:27:41.814271+00:00",
+      "ends": "2027-01-01T00:00:04.374464+00:00"
     }
   ]
 }
