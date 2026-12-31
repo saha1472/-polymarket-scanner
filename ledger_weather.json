@@ -1,5 +1,5 @@
 {
-  "cash": 54.52367823624135,
+  "cash": 52.516678236241354,
   "bets": [
     {
       "asset": "21778855006180788776429403918768899038985015043431518142791980986685107945419",
@@ -16774,6 +16774,226 @@
       },
       "closed": "2026-12-29T15:31:20.956676+00:00",
       "pnl": 0.33083333333333326
+    },
+    {
+      "asset": "938379637832064360388132644387149570640446175186392886740108203157480277504",
+      "condition": "0x02131aa33e46a226df14d49b69e0c02057000b00000000000000000000000600",
+      "title": "Will the highest temperature in Houston be between 76\u00b0F and 77\u00b0F on January 2?",
+      "outcome": "Yes",
+      "event": "highest-temperature-in-houston-on-january-2-2027",
+      "price": 0.68,
+      "shares": 1.4705882352941175,
+      "stake": 1.0,
+      "fee": 0.0031999999999999997,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "pashnin"
+      ],
+      "holders": {
+        "0x041c2b28ebbb5dde7c4663b7c73f58ebea888c1f": {
+          "name": "pashnin",
+          "size": 349.1875,
+          "entry": 0.6468,
+          "win_rate": 0.5846867749419954,
+          "roi": 0.32794255554046325,
+          "n": 431,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "a4f07f790592",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-31T21:20:38.117046+00:00",
+        "book": {
+          "asks": [
+            [
+              0.68,
+              622.81
+            ],
+            [
+              0.69,
+              6286.24
+            ],
+            [
+              0.7,
+              12.37
+            ],
+            [
+              0.71,
+              22.51
+            ],
+            [
+              0.72,
+              17.66
+            ]
+          ],
+          "bids": [
+            [
+              0.64,
+              144.0
+            ],
+            [
+              0.63,
+              150.1
+            ],
+            [
+              0.62,
+              25.0
+            ],
+            [
+              0.61,
+              24.17
+            ],
+            [
+              0.6,
+              6.53
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798752037129",
+          "hash": "fc1a0f543e9564ac5eff66aed71e552d55e2ad1f"
+        }
+      },
+      "opened": "2026-12-31T21:20:38.117110+00:00",
+      "ends": "2027-01-02T00:00:11.325772+00:00"
+    },
+    {
+      "asset": "1048984077173733461648147302199249663003998135944984073081080971942369953280",
+      "condition": "0x0251b435e906c96ce6aa8145f2905a011d000b00000000000000000000000600",
+      "title": "Will the highest temperature in Helsinki be 3\u00b0C on January 2?",
+      "outcome": "Yes",
+      "event": "highest-temperature-in-helsinki-on-january-2-2027",
+      "price": 0.62,
+      "shares": 1.6129032258064517,
+      "stake": 1.0,
+      "fee": 0.003800000000000001,
+      "order": "market",
+      "fee_rate": 0.01,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "pashnin"
+      ],
+      "holders": {
+        "0x041c2b28ebbb5dde7c4663b7c73f58ebea888c1f": {
+          "name": "pashnin",
+          "size": 270.9489,
+          "entry": 0.5407,
+          "win_rate": 0.5846867749419954,
+          "roi": 0.32794255554046325,
+          "n": 431,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "a4f07f790592",
+        "scan": "WEATHER",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2026-12-31T21:20:38.366990+00:00",
+        "book": {
+          "asks": [
+            [
+              0.62,
+              6.92
+            ],
+            [
+              0.63,
+              2106.24
+            ],
+            [
+              0.64,
+              35400.61
+            ],
+            [
+              0.65,
+              10.67
+            ],
+            [
+              0.66,
+              5.75
+            ]
+          ],
+          "bids": [
+            [
+              0.59,
+              121.78
+            ],
+            [
+              0.58,
+              5.0
+            ],
+            [
+              0.57,
+              20.0
+            ],
+            [
+              0.56,
+              5.29
+            ],
+            [
+              0.55,
+              5.26
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798752034950",
+          "hash": "4c2f33b1cd736824c35833a57ece45cd7c8bee9b"
+        }
+      },
+      "opened": "2026-12-31T21:20:38.367048+00:00",
+      "ends": "2027-01-02T00:00:11.575681+00:00"
     }
   ],
   "paused": false,
