@@ -1,11 +1,25 @@
 {
  "started": 1797483384.6143115,
- "open": {},
+ "open": {
+  "0x487c395a01745992556f7d4a677e5c7a3c8868532325f847cdf5200240562b2b": {
+   "t": 1798780279.2742784,
+   "side": "NO",
+   "event": "1373238",
+   "question": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
+   "shares": 10.21450459652707,
+   "cost": 10.0,
+   "fee": 0.0,
+   "price": 0.9789999999999999,
+   "depth": 55121.34,
+   "end": "2027-01-01T04:59:00Z"
+  }
+ },
  "events": [
   "1493464",
   "659673",
   "1455775",
-  "605660"
+  "605660",
+  "1373238"
  ],
- "supply_hour": 499660
+ "supply_hour": 499661
 }
