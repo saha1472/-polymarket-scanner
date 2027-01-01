@@ -1,4 +1,125 @@
 {
-  "cash": 50.0,
-  "bets": []
+  "cash": 49.0,
+  "bets": [
+    {
+      "asset": "648275722614066832852556892734679524923507005165270607531025117511392690176",
+      "condition": "0x016ee93afa0364f42ef081c6bc0a7c3a9a000000000000000000000000000000",
+      "title": "Israel x Iran ceasefire continues through January 2, 2027?",
+      "outcome": "Yes",
+      "event": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+      "price": 0.83,
+      "shares": 1.2048192771084338,
+      "stake": 1.0,
+      "fee": 0.0,
+      "order": "market",
+      "fee_rate": 0.0,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "0x6bAB66c4BB24c96Ed14dccA0f0979B38a6830FE5-1760703674960",
+        "RdogTest"
+      ],
+      "holders": {
+        "0x6bab66c4bb24c96ed14dcca0f0979b38a6830fe5": {
+          "name": "0x6bAB66c4BB24c96Ed14dccA0f0979B38a6830FE5-1760703674960",
+          "size": 3399.9899,
+          "entry": 0.7811,
+          "win_rate": 0.75,
+          "roi": 0.14431389863671928,
+          "n": 44,
+          "alt": true
+        },
+        "0x9908053b605b55c48c3b45cb269033091056062c": {
+          "name": "RdogTest",
+          "size": 3906.9999,
+          "entry": 0.82,
+          "win_rate": 0.59375,
+          "roi": 0.1862664136904493,
+          "n": 32,
+          "alt": false
+        }
+      },
+      "audit": {
+        "code": "8bbab0733061",
+        "scan": "GEOPOLITICS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.04,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2027-01-01T12:02:16.615106+00:00",
+        "book": {
+          "asks": [
+            [
+              0.83,
+              2320.51
+            ],
+            [
+              0.84,
+              56643.78382
+            ],
+            [
+              0.85,
+              47612.52
+            ],
+            [
+              0.86,
+              2633.25
+            ],
+            [
+              0.87,
+              12835.57
+            ]
+          ],
+          "bids": [
+            [
+              0.82,
+              1120.622222
+            ],
+            [
+              0.81,
+              6120.216315
+            ],
+            [
+              0.8,
+              2471.0
+            ],
+            [
+              0.78,
+              400.0
+            ],
+            [
+              0.77,
+              557.22
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798804931696",
+          "hash": "dd03f6f3723c2d46706526128c11d5ec324726e6"
+        }
+      },
+      "opened": "2027-01-01T12:02:16.615184+00:00",
+      "ends": "2027-01-03T00:00:03.413428+00:00"
+    }
+  ]
 }
