@@ -36,18 +36,6 @@
    "price": 0.993,
    "depth": 3492.21,
    "end": "2027-01-01T04:59:00Z"
-  },
-  "0xcee85d98e894da1f1252d2414e52075fc99b6c50b1a8560933c142d7e0799008": {
-   "t": 1798782979.3604956,
-   "side": "NO",
-   "event": "1427758",
-   "question": "EU country blames Russia for new sabotage attack by December 31, 2026?",
-   "shares": 10.172939979654121,
-   "cost": 10.0,
-   "fee": 0.0,
-   "price": 0.9829999999999999,
-   "depth": 7768.15,
-   "end": "2027-01-01T04:59:00Z"
   }
  },
  "events": [
@@ -60,5 +48,5 @@
   "79932",
   "1427758"
  ],
- "supply_hour": 499662
+ "supply_hour": 499663
 }
