@@ -1,5 +1,5 @@
 {
-  "cash": 44.73798131437517,
+  "cash": 43.725481314375166,
   "bets": [
     {
       "asset": "35884490298887308913705520208653379328000204842509957754720215868297869172357",
@@ -11767,6 +11767,133 @@
       "opened": "2026-12-21T19:31:24.875531+00:00",
       "ends": "2026-12-22T00:00:04.455677+00:00",
       "stops": {}
+    },
+    {
+      "asset": "770861168015274053512127745506545264076893102264067749893024757071342469120",
+      "condition": "0x01b44abddb76ed7d9b85e36dfd820ffb63000000000000000000000000000000",
+      "title": "Game Handicap: GE (-3.5) vs S8UL Esports (+3.5)",
+      "outcome": "Geekay Esports",
+      "event": "hok-ge-s8ul-2027-01-02",
+      "price": 0.75,
+      "shares": 1.3333333333333333,
+      "stake": 1.0,
+      "fee": 0.0125,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "bloodmaster"
+      ],
+      "holders": {
+        "0x58f8f1138be2192696378629fc9aa23c7910dc70": {
+          "name": "bloodmaster",
+          "size": 1467.9335,
+          "entry": 0.66,
+          "win_rate": 0.7076023391812866,
+          "roi": 0.105725302299845,
+          "n": 171,
+          "alt": true
+        }
+      },
+      "flow": {
+        "usd": 724.16,
+        "trades": 3,
+        "wallets": 3,
+        "ours_share": 0.2861,
+        "side_share": 0.7139,
+        "ours_is_bigger": false,
+        "top_wallet_share": 0.7139,
+        "top_wallet_usd": 517.0,
+        "price_move": 0.35,
+        "window_h": 6,
+        "reached_back_h": 5.07,
+        "truncated": false,
+        "flags": [
+          "fast_move"
+        ]
+      },
+      "audit": {
+        "code": "31815b548774",
+        "scan": "ESPORTS",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.05,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": 0.4,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2027-01-01T14:31:12.417761+00:00",
+        "book": {
+          "asks": [
+            [
+              0.75,
+              10.0
+            ],
+            [
+              0.76,
+              20.0
+            ],
+            [
+              0.77,
+              20.0
+            ],
+            [
+              0.78,
+              345.89
+            ],
+            [
+              0.82,
+              16.66
+            ]
+          ],
+          "bids": [
+            [
+              0.69,
+              5.0
+            ],
+            [
+              0.68,
+              22.05
+            ],
+            [
+              0.67,
+              50.0
+            ],
+            [
+              0.66,
+              1532.06647
+            ],
+            [
+              0.64,
+              6.3
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798813864222",
+          "hash": "ad6f0693a1cd99cf853ac1eaf53b5a596b7553d7"
+        }
+      },
+      "opened": "2027-01-01T14:31:12.417798+00:00",
+      "ends": "2027-01-02T00:00:04.645398+00:00"
     }
   ],
   "auto": {
