@@ -12,30 +12,6 @@
    "price": 0.9789999999999999,
    "depth": 55121.34,
    "end": "2027-01-01T04:59:00Z"
-  },
-  "0x5759fb62768738cda38232974fa399fd8bfbbe6c04d891a2c4cdb71731f8f692": {
-   "t": 1798782979.3604956,
-   "side": "YES",
-   "event": "79932",
-   "question": "Will the US strike 9 countries in 2026?",
-   "shares": 10.060362173038229,
-   "cost": 10.0,
-   "fee": 0.0,
-   "price": 0.9940000000000001,
-   "depth": 1047.95,
-   "end": "2027-01-01T04:59:00Z"
-  },
-  "0x30a1d62f46f58d036cccd96b0e468ff3165e238cd3bef03441370ad3c1fd1b86": {
-   "t": 1798782979.3604956,
-   "side": "NO",
-   "event": "79932",
-   "question": "Will the US strike 10 countries in 2026?",
-   "shares": 10.070493454179255,
-   "cost": 10.0,
-   "fee": 0.0,
-   "price": 0.993,
-   "depth": 3492.21,
-   "end": "2027-01-01T04:59:00Z"
   }
  },
  "events": [
@@ -48,5 +24,5 @@
   "79932",
   "1427758"
  ],
- "supply_hour": 499663
+ "supply_hour": 499664
 }
