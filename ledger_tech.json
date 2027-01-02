@@ -1,5 +1,5 @@
 {
-  "cash": 48.34978308598334,
+  "cash": 47.33078308598334,
   "bets": [
     {
       "asset": "26922035314154497018737638829774069315488348073215105242613348160492279741517",
@@ -2526,6 +2526,116 @@
       },
       "closed": "2027-01-01T07:16:02.401024+00:00",
       "pnl": 0.4461753623188408
+    },
+    {
+      "asset": "982947989225951589434397631837581984545413852809900960719852626977002357760",
+      "condition": "0x022c542f4640de90c7278688f81075a593008000000000000000000000000400",
+      "title": "Will OpenRouter process 290T or more tokens the week of December 28?",
+      "outcome": "Yes",
+      "event": "openrouter-token-usage-week-of-december-28",
+      "price": 0.62,
+      "shares": 1.6129032258064517,
+      "stake": 1.0,
+      "fee": 0.019000000000000003,
+      "order": "market",
+      "fee_rate": 0.05,
+      "fee_src": "market",
+      "status": "open",
+      "traders": [
+        "MolodoyKGB"
+      ],
+      "holders": {
+        "0x23679ad688b8a568110d2218350a76980de44be4": {
+          "name": "MolodoyKGB",
+          "size": 160.4,
+          "entry": 0.7403,
+          "win_rate": 0.6323529411764706,
+          "roi": 0.22261254899366859,
+          "n": 136,
+          "alt": true
+        }
+      },
+      "audit": {
+        "code": "ad9a9dcfc363",
+        "scan": "TECH",
+        "settings": {
+          "min_price": 0.4,
+          "max_price": 0.9,
+          "fee_rate": 0.04,
+          "max_bet": 1.0,
+          "max_chase": 0.1,
+          "hours": [
+            0.5,
+            36
+          ],
+          "min_return_if_win": 0.03,
+          "min_traders_agree": 1,
+          "trader_bar": {
+            "win_rate": 0.58,
+            "roi": 0.1,
+            "n": 30,
+            "days": 30,
+            "min_days": 7
+          },
+          "real_stop": null,
+          "per_event": 1,
+          "per_trader": 2,
+          "daily_loss_limit": 3.0
+        },
+        "time": "2027-01-02T12:01:11.468238+00:00",
+        "book": {
+          "asks": [
+            [
+              0.62,
+              11.89
+            ],
+            [
+              0.63,
+              14.97
+            ],
+            [
+              0.65,
+              7.03
+            ],
+            [
+              0.77,
+              124.69
+            ],
+            [
+              0.78,
+              150.03
+            ]
+          ],
+          "bids": [
+            [
+              0.34,
+              50.0
+            ],
+            [
+              0.33,
+              20.0
+            ],
+            [
+              0.27,
+              5.0
+            ],
+            [
+              0.17,
+              102.89
+            ],
+            [
+              0.16,
+              88.0
+            ]
+          ],
+          "min_order_size": "5",
+          "tick_size": "0.01",
+          "timestamp": "1798891268588",
+          "hash": "584e1a990ffbdad82b172b771c662effb2e7eaa5"
+        }
+      },
+      "opened": "2027-01-02T12:01:11.468270+00:00",
+      "ends": "2027-01-04T00:00:03.464108+00:00"
     }
   ]
 }
