@@ -14,7 +14,7 @@
       "order": "market",
       "fee_rate": 0.0,
       "fee_src": "market",
-      "status": "open",
+      "status": "lost",
       "traders": [
         "0x6bAB66c4BB24c96Ed14dccA0f0979B38a6830FE5-1760703674960",
         "RdogTest"
@@ -136,7 +136,9 @@
           "bid": 0.31,
           "pnl": -0.6265060240963856
         }
-      }
+      },
+      "closed": "2027-01-02T01:01:04.643069+00:00",
+      "pnl": -1.0
     }
   ]
 }
